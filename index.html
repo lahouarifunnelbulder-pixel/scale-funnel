@@ -1,658 +1,526 @@
 <!DOCTYPE html>
 <html lang="fr">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Scale-Funnel — Visibilité locale, appels et devis</title>
-    <meta
-      name="description"
-      content="Scale-Funnel aide les artisans, prestataires de services et entreprises locales à améliorer leur visibilité locale, leur présence Google et leurs demandes de devis."
-    />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="styles.css" />
-  </head>
-  <body>
-    <header class="site-header">
-      <div class="container header-inner">
-        <a href="#top" class="logo-slot" aria-label="Scale-Funnel">
-          <img src="logo-scale-funnel.png" alt="Scale-Funnel" class="logo-image" />
-          <span class="logo-text">Scale-Funnel</span>
-        </a>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Scale Funnel | Visibilité sur Google et dans les IA</title>
+<meta name="description" content="Agence de visibilité locale : fiche Google et Maps, site et SEO local, GEO pour ChatGPT et les IA. Plus d'appels et de devis. Diagnostic gratuit.">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Scale Funnel","url":"https://www.scale-funnel.com/","email":"contact@scale-funnel.com","description":"Agence de visibilité locale pour artisans, commerces et prestataires : fiche Google et Google Maps, site et SEO local, visibilité dans les réponses des IA (GEO).","areaServed":{"@type":"Country","name":"France"},"knowsAbout":["SEO local","Google Business Profile","Google Maps","Generative Engine Optimization","Création de site internet"],"sameAs":["https://www.instagram.com/scalefunnel1"]}</script>
+<link rel="canonical" href="https://www.scale-funnel.com/">
+<meta property="og:type" content="website"><meta property="og:locale" content="fr_FR"><meta property="og:site_name" content="Scale Funnel">
+<meta property="og:url" content="https://www.scale-funnel.com/"><meta property="og:title" content="Scale Funnel | Visibilité sur Google et dans les IA"><meta property="og:description" content="Agence de visibilité locale : fiche Google et Maps, site et SEO local, GEO pour ChatGPT et les IA. Plus d'appels et de devis. Diagnostic gratuit.">
+<meta property="og:image" content="https://www.scale-funnel.com/img/partage.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#470a68">
+<link rel="icon" href="img/logo-violet.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&family=Montserrat:wght@500&display=swap">
+<style>
+:root{color-scheme:light;--bar:61px;--f:-apple-system,BlinkMacSystemFont,"SF Pro Text",Inter,system-ui,sans-serif;--nuit:#1d0a29;--violet:#6a0f94;--vif:#8f22c2;--lilas:#f7f3fa;--trait:#e6dcec;--ink:#1d1124;--doux:#63566b;--or:#ffc533;--r:28px;--res:cubic-bezier(.22,1,.36,1);interpolate-size:allow-keywords}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--bar) - 1px);-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--ink);font:400 1.0625rem/1.55 var(--f);font-optical-sizing:auto;-webkit-font-smoothing:antialiased;overflow-x:clip}
+img{max-width:100%;height:auto;display:block}
+h1,h2,h3{margin:0;text-wrap:balance;font-weight:700}
+h1{font-size:clamp(2.6rem,5.3vw,4.5rem);line-height:1.04;letter-spacing:-.04em}
+h2{font-size:clamp(2.1rem,4.5vw,3.5rem);line-height:1.07;letter-spacing:-.035em}
+h3{font-size:1.375rem;line-height:1.2;letter-spacing:-.018em}
+p{margin:0;max-width:62ch;text-wrap:pretty}
+ul,ol{margin:0;padding:0;list-style:none}
+a{color:inherit}b{font-weight:600}
+:focus-visible{outline:3px solid var(--or);outline-offset:3px;border-radius:8px}
+.w{max-width:1140px;margin:auto}
+.band{padding:clamp(4.5rem,9vw,8.5rem) max(5vw,20px)}
+.tete{display:grid;gap:1.1rem;margin-bottom:clamp(2.2rem,4.5vw,4rem);max-width:46rem}
+.tete p{color:var(--doux);font-size:clamp(1.125rem,1.7vw,1.35rem);line-height:1.45;letter-spacing:-.012em}
+.sombre{background:var(--nuit);color:#fff}
+.lilas{background:var(--lilas)}
+.note{font-size:.875rem;line-height:1.45;letter-spacing:.005em;color:var(--doux)}
 
-        <nav class="main-nav" aria-label="Navigation principale">
-          <a href="#services">Services</a>
-          <a href="#methode">Méthode</a>
-          <a href="#realisations">Réalisations</a>
-          <a href="#faq">FAQ</a>
-        </nav>
+/* Boutons : réponse immédiate à l'appui */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:52px;padding:.8rem 1.6rem;border:0;border-radius:99px;background:var(--or);color:var(--nuit);font:600 1.0625rem/1.2 var(--f);letter-spacing:-.01em;text-decoration:none;text-align:center;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent;transition:transform .35s var(--res),background-color .2s}
+.btn:active{transform:scale(.96);transition-duration:.09s}
+.btn.ligne{background:#ffffff24;color:#fff}
+@media(hover:hover){.btn:hover{background:#ffd566}.btn.ligne:hover{background:#ffffff38}.btn.wa:hover{background:#1c9a4d!important}form .btn:hover{background:var(--vif)}}
 
-        <a href="https://calendly.com/scale-funnel/rdv-gratuit" class="button button-primary header-cta">Nous contacter</a>
-      </div>
-    </header>
+/* Barre : matière translucide, sans trait */
+header{position:sticky;top:0;z-index:9;color:#fff;padding:.4rem max(5vw,20px)}
+header::before{content:"";position:absolute;inset:0;background:#3a0b55b8;-webkit-backdrop-filter:blur(22px) saturate(180%);backdrop-filter:blur(22px) saturate(180%)}
+header .w{position:relative;display:flex;align-items:center;gap:1.8rem;min-height:52px}
+.logo{display:flex;align-items:center;gap:.65rem;font:500 1.15rem Montserrat,sans-serif;text-decoration:none;margin-right:auto;white-space:nowrap}
+.logo img{height:32px!important}
+nav{display:flex;gap:1.7rem}
+nav a{text-decoration:none;font-weight:500;font-size:.95rem;letter-spacing:.004em;padding:.7rem 0;transition:opacity .2s}
+@media(hover:hover){nav a:hover{opacity:.7}}
+header .btn{min-height:44px;padding:.4rem 1.15rem;font-size:.95rem;white-space:nowrap}
+#menu,header .btn{position:relative}#menu::after,header .btn::after{content:"";position:absolute;inset:-7px -4px}
+#menu{display:none;width:44px;height:44px;border:0;border-radius:50%;background:#ffffff24;color:#fff;cursor:pointer;transition:transform .35s var(--res)}
+#menu:active{transform:scale(.9);transition-duration:.09s}
+#menu path{transition:transform .4s var(--res);transform-origin:11px 8px}
+#menu[aria-expanded=true] path:first-child{transform:translateY(3px) rotate(45deg)}
+#menu[aria-expanded=true] path:last-child{transform:translateY(-3px) rotate(-45deg)}
 
-    <main id="top">
-      <section class="hero-section">
-        <div class="hero-bg" aria-hidden="true">
-          <span class="hero-orb hero-orb-left"></span>
-          <span class="hero-orb hero-orb-right"></span>
-          <span class="hero-grid-lines"></span>
-        </div>
+.hero{position:relative;margin-top:calc(-1*var(--bar));padding-top:calc(var(--bar) + clamp(2.5rem,5vw,4.5rem));padding-bottom:0;background:radial-gradient(75% 95% at 78% 32%,#a23bd6 0,#7717a6 45%,#470a68 100%);color:#fff;overflow:hidden}
+#pts{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.hero .w{position:relative;display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:clamp(2rem,4vw,4rem);align-items:center}
+.hero .txt{display:grid;gap:1.6rem;padding-bottom:clamp(3rem,6vw,5.5rem)}
+.hero h1>span{display:block}
+#mot{display:inline-block;overflow:hidden;white-space:nowrap;vertical-align:bottom;margin:.1em 0 .12em;padding:.02em .24em .1em;border-radius:.26em;background:#fff;color:var(--violet);transition:width .55s var(--res)}
+#mot span{display:inline-block;transition:opacity .26s,transform .5s var(--res),filter .4s}
+#mot.sort span{opacity:0;transform:translateY(-.35em);filter:blur(8px)}
+#mot.entre span{opacity:0;transform:translateY(.35em);filter:blur(8px);transition:none}
+.hero .txt>p{font-size:clamp(1.125rem,1.6vw,1.3rem);line-height:1.45;letter-spacing:-.012em;color:#f6e9fc;max-width:36em}
+.act{display:flex;flex-wrap:wrap;gap:.75rem}
+.scene{position:relative;align-self:end;padding-left:56px}
+.tel{background:#fff;color:var(--ink);border:9px solid #140519;border-bottom:0;border-radius:46px 46px 0 0;box-shadow:0 0 0 1px #ffffff40,0 40px 80px #1d0a2966;padding:18px 15px 26px;max-width:372px;margin-left:auto;display:grid;gap:11px;font-size:.95rem;line-height:1.4}
+.rech{display:flex;align-items:center;gap:10px;border-radius:14px;padding:11px 14px;background:#f1eaf5;font-weight:500}
+.carte{border-radius:18px;overflow:hidden;background:#ece4f1}
+.res{display:grid;grid-template-columns:1fr auto;gap:2px 10px;padding:12px 14px;border-radius:18px;background:#f5f0f8}
+.res.vous{background:var(--violet);color:#fff}
+.et{color:#8f5600;font-weight:600;font-size:.9rem}.vous .et{color:var(--or)}
+.res i{font-style:normal;grid-row:1/3;grid-column:2;align-self:center;width:38px;height:38px;border-radius:50%;background:var(--or);display:grid;place-items:center;color:var(--nuit)}
+.ia{min-height:120px;background:#26083ad9;-webkit-backdrop-filter:blur(24px) saturate(170%);backdrop-filter:blur(24px) saturate(170%);color:#fff;border-radius:22px;padding:15px 17px;margin-left:-86px;box-shadow:inset 0 1px #ffffff33,0 18px 44px #1d0a2959;font-weight:500}
+.ia small{display:block;color:#e9d3f5;font-size:.86rem;margin-bottom:5px}
+.ecrit::after{content:"";display:inline-block;width:2px;height:1.05em;margin:0 -4px 0 2px;vertical-align:-2px;background:var(--or)}
+.pin{position:absolute;left:-6px;top:22px;width:112px;aspect-ratio:260/347;z-index:2;filter:drop-shadow(0 14px 14px #1d0a2959);animation:flotte 5.5s ease-in-out infinite alternate}
+.pin i{position:absolute;inset:0;background:url(img/epingle-parle.webp) 0 0/500% 100%}
+/* Bras : ils pivotent à l'épaule, celui de l'étoile se lève quand l'IA cite l'entreprise */
+.pin img{position:absolute;top:15%;left:73%;width:89%;max-width:none;transform-origin:15% 50%;transform:rotate(40deg);animation:bras 3.4s ease-in-out infinite alternate}
+.pin img.star{transform-origin:15% 50%;left:-2%;scale:-1 1;transform:rotate(30deg);animation-name:bras-etoile;animation-duration:2.9s;transition:rotate .8s var(--res)}
+.pin.leve img.star{rotate:78deg}
+@keyframes flotte{from{transform:translateY(3px) rotate(-1.5deg)}to{transform:translateY(-5px) rotate(2deg)}}
+@keyframes bras{from{transform:rotate(46deg)}to{transform:rotate(31deg)}}
+@keyframes bras-etoile{from{transform:rotate(34deg)}to{transform:rotate(22deg)}}
 
-        <div class="container hero-grid">
-          <div class="hero-content">
-            <p class="eyebrow">Agence marketing pour professionnels locaux</p>
-            <h1>
-              <span class="hero-line">Soyez plus <span class="text-accent">visible</span></span>
-              <span class="hero-line">localement et obtenez</span>
-              <span class="hero-line">plus d' <span class="text-accent">appels</span></span>
-            </h1>
-            <p class="hero-text">
-              Scale-Funnel aide les artisans et prestataires locaux à mieux ressortir sur <span class="text-highlight">Google</span> et à transformer cette visibilité en <span class="text-highlight">demandes de devis</span>.
-            </p>
 
-            <ul class="hero-list">
-              <li>Présence locale plus claire et plus rassurante</li>
-              <li>Visibilité Google mieux travaillée</li>
-              <li>Page pensée pour générer plus de devis</li>
-            </ul>
+.chif strong{display:block;font-weight:700;font-size:clamp(2.6rem,5.4vw,4.5rem);line-height:1.02;letter-spacing:-.045em;color:var(--violet);font-variant-numeric:tabular-nums}
 
-            <div class="hero-actions">
-              <a href="https://calendly.com/scale-funnel/rdv-gratuit" class="button button-primary">Faire le point sur votre visibilité</a>
-            </div>
+.duel li{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1fr) minmax(0,1.15fr);gap:clamp(1.5rem,4vw,4rem);align-items:baseline;padding-block:clamp(1.7rem,3vw,2.7rem);border-top:1px solid var(--trait)}
+.duel li:last-child{padding-bottom:0}
+.duel h3{font-size:clamp(1.9rem,3.4vw,2.8rem);line-height:1.05;letter-spacing:-.036em}
+.duel div{color:var(--doux)}
+.duel div+div{color:var(--ink);font-size:1.2rem;line-height:1.42;letter-spacing:-.012em;font-weight:500}
+.duel b{display:block;font-size:.875rem;letter-spacing:.004em;margin-bottom:.3rem}
+.duel div+div b{color:var(--vif)}
 
-            <p class="hero-note">Approche sur mesure pour artisans, prestataires de services et entreprises locales.</p>
-          </div>
+/* Services : l'illustration reste en place, le texte défile */
+.serv{display:grid;gap:3.5rem}
+.serv svg{display:block;width:100%;height:auto;border-radius:32px;background:#eddff5}
+.serv article{display:grid;gap:1.1rem;align-content:center}
+.serv h3{font-size:clamp(1.75rem,3vw,2.5rem);line-height:1.08;letter-spacing:-.034em}
+.serv article>p{color:var(--doux);font-size:1.15rem;line-height:1.5}
+.fixe{display:none}
+@media(min-width:941px){
+ .js .serv{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:0 clamp(3rem,7vw,7rem)}
+ .js .fixe{display:grid;grid-row:1/4;position:sticky;top:calc(50vh - 150px);align-self:start}
+ .fixe svg{grid-area:1/1;opacity:0;transform:scale(.96);transition:opacity .45s,transform .7s var(--res)}
+ .fixe svg.actif{opacity:1;transform:none}
+ .js .serv article{grid-column:2;min-height:64vh;transition:opacity .45s;opacity:.28}
+ .js .serv article.actif{opacity:1}
+ .js .serv article>svg{display:none}
+ .js .serv article:nth-of-type(1){min-height:54vh;align-content:start}
+}
+.coche{display:grid;gap:.65rem;margin-top:.3rem}
+.coche li{padding-left:1.7rem;position:relative;line-height:1.4}
+.coche li::before{content:"";position:absolute;left:2px;top:.34em;width:13px;height:7px;border:solid var(--vif);border-width:0 0 2.5px 2.5px;transform:rotate(-45deg)}
 
-          <aside class="hero-panel" aria-label="Résultat attendu">
-            <div class="panel-card panel-card-premium">
-              <p class="panel-label">Ce que le visiteur doit ressentir</p>
-              <div class="panel-topline">
-                <span class="status-dot"></span>
-                <span>Une offre claire, locale et crédible</span>
-              </div>
-              <div class="panel-metrics">
-                <div class="metric-card">
-                  <strong>Compréhension rapide</strong>
-                  <span>Vos services et votre zone d’intervention se lisent en quelques secondes.</span>
-                </div>
-                <div class="metric-card">
-                  <strong>Prise de contact simplifiée</strong>
-                  <span>Le parcours met le devis en avant sans détour inutile.</span>
-                </div>
-              </div>
-              <div class="panel-highlight">
-                <strong>Résultat attendu</strong>
-                <p>Une page qui rassure vite et donne plus facilement envie de demander un devis.</p>
-              </div>
-            </div>
-          </aside>
-        </div>
-      </section>
+/* Démonstration Google / IA */
+.geo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.92fr);gap:clamp(2.5rem,6vw,6rem);align-items:center}
+.geo .g{display:grid;gap:1.4rem}
+.geo .g p{color:#dccde6;font-size:clamp(1.1rem,1.5vw,1.25rem);line-height:1.5;letter-spacing:-.01em}
+.demo{--p:0;display:grid;gap:1.2rem}
+.seg{position:relative;display:grid;grid-template-columns:1fr 1fr;padding:4px;border-radius:99px;background:#ffffff1f;touch-action:pan-y;user-select:none;-webkit-user-select:none;cursor:pointer}
+.seg::before{content:"";position:absolute;inset:4px 50% 4px 4px;border-radius:99px;background:#fff;box-shadow:0 3px 10px #0003;transform:translateX(calc(var(--p)*100%)) scale(var(--e,1))}
+.seg button{position:relative;min-height:44px;border:0;background:none;color:#fff;font:600 1rem/1.2 var(--f);letter-spacing:-.01em;cursor:pointer;border-radius:99px;transition:color .2s}
+.seg button[aria-selected=true]{color:var(--nuit)}
+.vues{display:grid;background:#fff;color:var(--ink);border-radius:var(--r);overflow:hidden}
+.vues>div{grid-area:1/1;padding:1.4rem;display:grid;gap:.65rem;align-content:start}
+.vues>div:first-child{opacity:calc(1 - var(--p)*2);transform:translateX(calc(var(--p)*-40px))}
+.vues>div:last-child{opacity:calc(var(--p)*2 - 1);transform:translateX(calc((1 - var(--p))*40px))}
+.vues .res{border-radius:16px}
+.vues .res span{color:var(--doux);font-size:.9rem}.vues .vous span{color:#ecd9f6}
+.bul{border-radius:20px;padding:.85rem 1.1rem;background:#f1eaf5;justify-self:start;max-width:92%}
+.bul.q{justify-self:end;background:var(--violet);color:#fff}
+.bul ol{list-style:decimal;padding-left:1.3rem;display:grid;gap:.35rem;margin-top:.45rem}
+.vues .fin{font-weight:600;padding-top:.4rem;letter-spacing:-.01em}
+.trois{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(2rem,5vw,4.5rem);margin-top:clamp(3.5rem,7vw,6.5rem)}
+.trois li{display:grid;gap:.7rem;align-content:start}
+.trois h3{font-size:1.6rem;letter-spacing:-.028em}
+.trois p{color:#dccde6}
+.franc{margin-top:2.2rem;max-width:50em!important;color:#dccde6}
+.franc b{color:#fff}
 
-      <section class="section section-light" id="problemes">
-        <div class="container section-grid">
-          <div class="section-copy">
-            <p class="eyebrow">Une situation fréquente</p>
-            <h2>Vous avez le savoir-faire, mais votre <span class="problem-accent">présence locale</span> ne travaille pas assez pour vous</h2>
-            <p>
-              Quand votre message est flou, que votre fiche Google rassure peu ou que votre page ne pousse pas à l’action, vos prospects visitent… puis <span class="problem-inline-emphasis">repartent sans vous appeler</span>.
-            </p>
-          </div>
+.visa li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:1.4rem clamp(2rem,6vw,6rem);align-items:center;padding-block:clamp(2rem,4vw,3.4rem);border-top:1px solid var(--trait)}
+.visa .agir{margin-top:clamp(1rem,2vw,2rem);padding-block:clamp(3.4rem,7vw,6.5rem);border:0;background:var(--violet);color:#fff;box-shadow:0 0 0 100vmax var(--violet);clip-path:inset(0 -100vmax)}
+.visa .agir h3{color:#fff;font-size:clamp(4rem,9.5vw,8.2rem)}.visa .agir :is(em,dt){color:var(--or)}.visa .agir div p{color:#f0e2f8}.visa .agir .btn{margin-top:1.7rem}
+.visa h3{font-size:clamp(3.1rem,6.6vw,5.6rem);line-height:.98;letter-spacing:-.052em;color:var(--ink);margin-bottom:.8rem}
+.visa em{font-style:normal;color:var(--vif)}
+.visa div p{font-size:1.15rem;letter-spacing:-.01em;color:var(--doux);line-height:1.4}
+.visa dl{margin:0;display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,3vw,2.6rem)}
+.visa dt{font-weight:600;font-size:.875rem;color:var(--vif)}.visa dd{margin:.25rem 0 0}
 
-          <div class="card-grid">
-            <article class="info-card">
-              <span class="problem-card-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" focusable="false">
-                  <path d="M12 21c4.42 0 8-3.58 8-8s-3.58-8-8-8-8 3.58-8 8 3.58 8 8 8Zm0-10v4m0 0-2.8-2.8M12 15l2.8-2.8" />
-                </svg>
-              </span>
-              <h3>Manque de visibilité locale</h3>
-              <p>Votre activité existe, mais elle ressort trop peu dans votre zone.</p>
-            </article>
-            <article class="info-card">
-              <span class="problem-card-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" focusable="false">
-                  <path d="M4 7.5h16M7 4h10a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1Zm2 6h6m-6 4h4" />
-                </svg>
-              </span>
-              <h3>Fiche Google sous-exploitée</h3>
-              <p>Vos services sont là, mais ils ne sont pas assez mis en valeur.</p>
-            </article>
-            <article class="info-card">
-              <span class="problem-card-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" focusable="false">
-                  <path d="M6.8 5.5h3.1l1.4 3.1-1.9 1.8a13 13 0 0 0 4.2 4.2l1.8-1.9 3.1 1.4v3.1A1.8 1.8 0 0 1 16.7 19c-6.4-.5-11.2-5.4-11.7-11.7A1.8 1.8 0 0 1 6.8 5.5Z" />
-                </svg>
-              </span>
-              <h3>Peu d’appels malgré votre savoir-faire</h3>
-              <p>Votre expertise est réelle, mais elle se transforme encore trop peu en prises de contact.</p>
-            </article>
-          </div>
-        </div>
-      </section>
+.phare{background:var(--nuit);color:#fff;}
+.phare .g{display:grid;gap:1.2rem}
+.phare h3{font-size:clamp(1.6rem,2.6vw,2.1rem);line-height:1.08;letter-spacing:-.034em}
+.phare p{color:#dccde6}
+.phare .chif strong{color:#fff;font-size:clamp(2.6rem,4.5vw,3.6rem)}
+.phare .note{color:#c5b1d1}
+.date{font-weight:600;color:var(--or)}
+.preuves-ia{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.95fr) minmax(0,1fr);gap:2rem clamp(1.4rem,3vw,2.6rem);align-items:center}
+.preuves-ia h2{margin:.5rem 0 .9rem;font-size:clamp(2rem,3.5vw,2.9rem);line-height:1.06;letter-spacing:-.036em}
+#preuve-ia{padding-block:clamp(3.5rem,7vw,6.5rem)}
+.lien{color:var(--violet);font-weight:600;text-underline-offset:4px}
+.preuves-ia .g{align-content:start;gap:1.5rem}
+.preuves-ia figure{margin:0;display:grid;gap:.7rem;align-content:start}
+.preuves-ia figcaption{font-weight:600;letter-spacing:-.01em}
+.capt{border-radius:20px;overflow:hidden;background:#fff}
+.capt div{position:relative}
+.capt img{display:block;width:100%}
+.capt i{position:absolute;background:var(--or);mix-blend-mode:multiply;border-radius:5px;opacity:.75;transform-origin:0 50%;transition:transform .9s var(--res) .55s}
+.js .rv:not(.vu) .capt i{transform:scaleX(0)}
+.chif{display:flex;flex-wrap:wrap;gap:1rem 1.9rem}
+.chif strong{font-size:2.2rem}
+.chif li{font-size:.95rem;line-height:1.35;max-width:9.5em}
+.cas{display:grid;gap:clamp(3.5rem,8vw,7rem)}
+.cas article{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(2.5rem,5vw,5rem);align-items:center}
+.cas article:nth-child(even){grid-template-columns:minmax(0,1fr) minmax(0,1.3fr)}.cas article:nth-child(even) .mock{order:1}
+.cas .t{display:grid;gap:1rem}
+.cas .date{color:var(--vif);margin-bottom:-.7rem}
+.cas h3{font-size:clamp(1.5rem,2.5vw,2.05rem);line-height:1.1;letter-spacing:-.032em}
+.cas .t>p:not(.note){color:var(--doux)}
+.cas .chif{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:.8rem}.cas .chif strong{font-size:clamp(1.9rem,3vw,2.5rem)}.cas .chif li{font-size:.9rem}
+.mock{position:relative;padding:0 0 1.6rem 3%}
+.ordi{position:relative;width:93%;margin-bottom:26px;border:solid #140519;border-width:9px 9px 11px;border-radius:16px 16px 4px 4px;background:#140519}
+.ordi::after{content:"";position:absolute;left:-7%;right:-7%;top:calc(100% + 11px);height:11px;border-radius:2px 2px 14px 14px;background:linear-gradient(#d9d2de,#a79cae)}
+.ordi img{display:block;width:100%;aspect-ratio:1.62;object-fit:cover;object-position:0 0;border-radius:7px 7px 0 0}
+.mob{position:absolute;right:0;bottom:0;width:24%;height:auto;filter:drop-shadow(0 0 1px #fff) drop-shadow(0 16px 22px #1d0a2959);transition:transform 1s var(--res) .3s}
+.js .rv:not(.vu) .mob{transform:translateY(46px)}
 
-      <section class="section section-dark" id="services">
-        <div class="container section-grid align-center">
-          <div class="section-copy narrow light-copy">
-            <p class="eyebrow">La solution</p>
-            <h2>Une présence locale plus claire pour inspirer confiance et obtenir <span class="solution-accent">plus d’appels</span></h2>
-            <p>
-              Scale-Funnel structure votre <span class="solution-inline-emphasis">visibilité Google</span>, votre image et votre page pour que vos visiteurs comprennent rapidement votre activité, vous fassent confiance et sachent comment <span class="solution-inline-emphasis">vous contacter</span>.
-            </p>
-          </div>
+.etapes{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2rem;--l:0}
+.etapes::before,.etapes::after{content:"";position:absolute;left:0;right:0;top:6px;height:2px;background:#dccbe7;transform-origin:0 0}
+.etapes::after{background:var(--vif);animation:trait linear both;animation-timeline:view();animation-range:entry 60% cover 55%}
+@keyframes trait{from{transform:scale(0,1)}}
+.etapes li{position:relative;z-index:1;display:grid;gap:.5rem;align-content:start;padding-top:2.1rem}
+.etapes li::before{content:"";position:absolute;left:0;top:0;width:14px;height:14px;border-radius:50%;background:var(--vif);box-shadow:0 0 0 6px var(--lilas)}
+.etapes p{color:var(--doux)}
 
-          <div class="feature-stack">
-            <article class="feature-card">
-              <span class="solution-card-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" focusable="false">
-                  <path d="M12 21c4.42 0 8-3.58 8-8s-3.58-8-8-8-8 3.58-8 8 3.58 8 8 8Zm0 0V9m0 0-2.8 2.8M12 9l2.8 2.8" />
-                </svg>
-              </span>
-              <h3>Visibilité locale renforcée</h3>
-              <p>Mettez davantage en avant votre métier, vos services et votre zone d’intervention.</p>
-            </article>
-            <article class="feature-card">
-              <span class="solution-card-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" focusable="false">
-                  <path d="M12 3.5 4.8 6.2v5.9c0 4.1 3 7.9 7.2 9.1 4.2-1.2 7.2-5 7.2-9.1V6.2L12 3.5Zm-2.2 8.5 1.7 1.7 3.5-3.5" />
-                </svg>
-              </span>
-              <h3>Confiance immédiate</h3>
-              <p>Une présentation plus claire et plus professionnelle pour rassurer rapidement.</p>
-            </article>
-            <article class="feature-card">
-              <span class="solution-card-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" focusable="false">
-                  <path d="M6.8 5.5h3.1l1.4 3.1-1.9 1.8a13 13 0 0 0 4.2 4.2l1.8-1.9 3.1 1.4v3.1A1.8 1.8 0 0 1 16.7 19c-6.4-.5-11.2-5.4-11.7-11.7A1.8 1.8 0 0 1 6.8 5.5Z" />
-                </svg>
-              </span>
-              <h3>Plus d’appels et de devis</h3>
-              <p>Une page pensée pour guider le visiteur vers la prise de contact.</p>
-            </article>
-          </div>
-        </div>
+.faq{max-width:820px!important}
+details{border-bottom:1px solid var(--trait)}
+summary{cursor:pointer;padding:1.3rem 2.8rem 1.3rem 0;font-weight:600;font-size:1.2rem;line-height:1.3;letter-spacing:-.016em;list-style:none;position:relative;-webkit-tap-highlight-color:transparent;transition:opacity .2s}
+summary:active{opacity:.55;transition-duration:0s}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";position:absolute;right:.5rem;top:1.5rem;width:9px;height:9px;border:solid var(--vif);border-width:0 2.5px 2.5px 0;transform:rotate(45deg);transition:transform .4s var(--res)}
+details[open] summary::after{transform:translateY(5px) rotate(225deg)}
+details::details-content{height:0;opacity:0;overflow:clip;transition:height .45s var(--res),opacity .3s,content-visibility .45s allow-discrete}
+details[open]::details-content{height:auto;opacity:1}
+details p{padding-bottom:1.5rem;color:var(--doux)}
+details p:not(:last-child){padding-bottom:.8rem}
 
-        <div class="container cta-row">
-          <a href="https://calendly.com/scale-funnel/rdv-gratuit" class="button button-primary">Parlons ensemble de votre projet</a>
-        </div>
-      </section>
+.final{background:radial-gradient(75% 110% at 20% 20%,#a23bd6 0,#7717a6 45%,#470a68 100%);color:#fff}
+.final .w{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(2.5rem,6vw,6rem);align-items:center}
+.final .g{display:grid;gap:1.5rem;justify-items:start}
+.final .g>p{font-size:1.2rem;letter-spacing:-.012em;color:#f6e9fc}
+.canaux{display:flex;flex-wrap:wrap;gap:.75rem}
+.canaux .btn.wa{background:#188244;color:#fff}
+form{background:#fff;color:var(--ink);border-radius:36px;padding:clamp(1.5rem,3vw,2.2rem);display:grid;gap:1rem;box-shadow:0 30px 70px #1d0a2947}
+form h3{font-size:1.6rem;letter-spacing:-.026em}
+label{font-weight:500;font-size:.95rem;display:grid;gap:.35rem}
+input{font:400 1.0625rem/1.3 var(--f);min-height:50px;padding:.7rem 1rem;border:1px solid #cbbcd5;border-radius:14px;background:#fff;color:var(--ink);width:100%;transition:border-color .2s,box-shadow .2s}
+input:focus{outline:0;border-color:var(--vif);box-shadow:0 0 0 4px #8f22c238}
+form .btn{background:var(--violet);color:#fff}
+footer{background:var(--nuit);color:#cdbbd8;padding:3rem max(5vw,20px);font-size:.95rem}
+footer .w{display:flex;flex-wrap:wrap;gap:1.6rem 3rem;justify-content:space-between}
+footer .w>div{display:grid;gap:.55rem;align-content:start}
+footer .logo{color:#fff}footer a{text-decoration:none}
+@media(hover:hover){footer a:hover{color:#fff}}
+#pause{background:none;border:0;color:inherit;font:inherit;text-align:left;padding:.4rem 0;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+#bulle{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:calc(16px + env(safe-area-inset-bottom));z-index:8;width:60px;height:60px;border-radius:50%;background:#1a9e4b;color:#fff;display:grid;place-items:center;box-shadow:0 10px 28px #1d0a2947;transition:transform .45s var(--res)}
+#bulle svg{width:32px;height:32px}
+#bulle:active{transform:scale(.92);transition-duration:.09s}
 
-      <section class="section section-muted" id="methode">
-        <div class="container method-shell">
-          <div class="section-copy centered method-copy">
-            <p class="eyebrow">La méthode VISA</p>
-            <h2>4 piliers pour être mieux trouvé sur Google et plus simple à contacter</h2>
-            <p>
-              Avec la méthode VISA, nous structurons votre présence locale pour améliorer votre visibilité sur Google, renforcer l’image de votre page et faciliter la prise de contact.
-            </p>
-          </div>
+/* Apparitions : courtes, sans rebond */
+.js .rv{opacity:0;transform:translateY(18px);transition:opacity .6s ease-out var(--d,0s),transform .8s var(--res) var(--d,0s)}
+.js .rv.vu{opacity:1;transform:none}
+.fige *,.fige *::before,.fige *::after{animation-play-state:paused!important}
 
-          <ol class="method-timeline visa-timeline" aria-label="Méthode VISA en 4 piliers">
-            <li class="method-step visa-step">
-              <span class="method-index">01</span>
-              <article class="method-card visa-card">
-                <span class="visa-letter" aria-hidden="true">V</span>
-                <span class="method-icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" focusable="false">
-                    <path d="M12 21s7-4.4 7-9.2A7 7 0 1 0 5 11.8C5 16.6 12 21 12 21Zm0-9.2a2.1 2.1 0 1 0 0 .01Zm0-4.6v1.2m4.6 3.4h-1.2m-6.8 0H7.4" />
-                  </svg>
-                </span>
-                <h3>Visibilité</h3>
-                <h4>Votre activité doit être plus facile à trouver sur Google dans votre zone.</h4>
-                <p>Nous travaillons votre présence locale sur Google pour mieux faire ressortir votre activité, vos services et votre zone d’intervention.</p>
-              </article>
-            </li>
-            <li class="method-step visa-step">
-              <span class="method-index">02</span>
-              <article class="method-card visa-card">
-                <span class="visa-letter" aria-hidden="true">I</span>
-                <span class="method-icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" focusable="false">
-                    <path d="M12 3.6 4.8 6.4v5.7c0 4.2 3.1 8 7.2 9.2 4.1-1.2 7.2-5 7.2-9.2V6.4L12 3.6Zm0 4.1 1 2 2.3.3-1.7 1.7.4 2.4-2-1.1-2 1.1.4-2.4-1.7-1.7 2.3-.3 1-2Z" />
-                  </svg>
-                </span>
-                <h3>Image</h3>
-                <h4>Votre site doit rassurer dès les premières secondes.</h4>
-                <p>Nous renforçons la clarté et la qualité perçue de votre page pour donner une image plus sérieuse, plus propre et plus professionnelle.</p>
-              </article>
-            </li>
-            <li class="method-step visa-step">
-              <span class="method-index">03</span>
-              <article class="method-card visa-card">
-                <span class="visa-letter" aria-hidden="true">S</span>
-                <span class="method-icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" focusable="false">
-                    <path d="M4.5 5.5h15v13h-15v-13Zm5 0v13M14.5 5.5v13M4.5 10h15M4.5 14h15" />
-                  </svg>
-                </span>
-                <h3>Structure</h3>
-                <h4>Votre message et votre page doivent être simples à comprendre.</h4>
-                <p>Nous structurons votre contenu pour que le visiteur comprenne rapidement ce que vous faites, pour qui, et pourquoi il devrait vous contacter.</p>
-              </article>
-            </li>
-            <li class="method-step visa-step">
-              <span class="method-index">04</span>
-              <article class="method-card visa-card">
-                <span class="visa-letter" aria-hidden="true">A</span>
-                <span class="method-icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" focusable="false">
-                    <path d="M6.8 5.5h3.1l1.4 3.1-1.9 1.8a13 13 0 0 0 4.2 4.2l1.8-1.9 3.1 1.4v3.1A1.8 1.8 0 0 1 16.7 19c-6.4-.5-11.2-5.4-11.7-11.7A1.8 1.8 0 0 1 6.8 5.5Z M18.7 6.5a2.6 2.6 0 0 1 0 3.7 M20.8 4.4a5.6 5.6 0 0 1 0 7.9" />
-                  </svg>
-                </span>
-                <h3>Action</h3>
-                <h4>Le visiteur doit savoir quoi faire sans hésiter.</h4>
-                <p>Nous mettons en place un parcours clair pour favoriser les appels, les demandes de devis et les prises de contact.</p>
-              </article>
-            </li>
-          </ol>
+@media(max-width:940px){
+ :root{--bar:48px}
+ header{padding-block:0}header .w{min-height:48px}header .btn{min-height:32px;padding:.2rem .85rem;font-size:.85rem}#menu{width:32px;height:32px}#menu svg{width:18px}.logo{font-size:.98rem;gap:.45rem}.logo img{height:24px!important}
+ .cas article{grid-template-columns:minmax(0,1fr)!important;gap:1.6rem}.cas article .mock{order:0!important}
+ .duel li{grid-template-columns:minmax(0,1fr);gap:.9rem}.visa li{grid-template-columns:minmax(0,1fr)}
+ .trois{grid-template-columns:minmax(0,1fr);gap:2.2rem}
+ #menu{display:grid;place-items:center}header .w{gap:.6rem}
+ nav{position:absolute;right:0;top:calc(100% + 8px);width:min(300px,100%);flex-direction:column;gap:0;padding:.5rem 1.3rem;border-radius:26px;background:#2b0b40d9;-webkit-backdrop-filter:blur(30px) saturate(180%);backdrop-filter:blur(30px) saturate(180%);box-shadow:inset 0 1px #ffffff33,0 24px 60px #1d0a2980;transform-origin:calc(100% - 22px) -20px;opacity:0;visibility:hidden;transform:scale(.7);filter:blur(8px);transition:transform .4s var(--res),opacity .22s,filter .3s,visibility .3s}
+ nav.ouvert{opacity:1;visibility:visible;transform:none;filter:none}
+ nav a{padding:.95rem 0;font-size:1.1rem}nav a+a{border-top:1px solid #ffffff1f}
+ .hero .w,.geo,.final .w{grid-template-columns:minmax(0,1fr)}
+ .hero .txt{padding-bottom:0}.scene{justify-self:center;width:min(100%,440px)}
+ .serv{grid-template-columns:minmax(0,1fr)}
+ .etapes{grid-template-columns:minmax(0,1fr);gap:2.2rem}.etapes::before,.etapes::after{left:6px;right:auto;top:6px;bottom:3rem;width:2px;height:auto}@keyframes trait{from{transform:scale(1,0)}}.etapes li{padding:0 0 0 2.2rem}.etapes li::before{top:5px}
+ .preuves-ia{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:640px){
+ .capt.large{overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none}.capt.large div{width:620px}
+ footer{padding-bottom:92px!important}
+ .hero .w{gap:1.7rem}.scene{padding-left:42px}.pin{width:70px;top:78px;left:9px}.pin img.star{rotate:-26deg}.ia{margin-left:-42px}#rep{display:block;min-height:4.7em}
+ .act .btn{width:100%}
+ .cas .chif{gap:.7rem}.cas .chif strong{font-size:1.6rem;white-space:nowrap}.cas .chif li{font-size:.82rem}
+ .ordi{border-width:6px 6px 8px;border-radius:11px 11px 3px 3px;margin-bottom:18px}.ordi::after{top:calc(100% + 8px);height:8px}.ordi img{border-radius:5px 5px 0 0}.ordi{width:90%}.mob{width:25%}
+ .visa dl{gap:1.4rem}.visa dd{font-size:1rem;line-height:1.45}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition-property:opacity,color,background-color!important;transition-duration:.2s!important}}
+@media(prefers-reduced-transparency:reduce),(prefers-contrast:more){header::before,.ia{background:#2b0b40;-webkit-backdrop-filter:none;backdrop-filter:none}nav{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}@media(max-width:940px){nav{background:#2b0b40}}}
+@media(prefers-contrast:more){:root{--doux:#40344a}.seg{outline:1px solid #fff}input{outline:1px solid #63566b}}
+</style>
+<script>if(!matchMedia("(prefers-reduced-motion:reduce)").matches&&"IntersectionObserver"in window)document.documentElement.classList.add("js")</script>
+</head>
+<body>
+<header><div class="w">
+ <a class="logo" href="#accueil"><img src="img/logo-blanc.png" alt="" width="238" height="206" style="width:auto;height:36px">Scale Funnel</a>
+ <nav id="nav" aria-label="Navigation principale"><a href="#services">Services</a><a href="#ia">Visibilité IA</a><a href="#methode">Méthode VISA</a><a href="#resultats">Résultats</a><a href="#faq">Questions</a></nav>
+ <a class="btn" href="https://calendly.com/scale-funnel/rdv-gratuit">Diagnostic gratuit</a>
+ <button id="menu" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav"><svg width="22" height="16" viewBox="0 0 22 16" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M2 5h18"/><path d="M2 11h18"/></svg></button>
+</div></header>
 
-          <div class="method-cta-row">
-            <a href="https://calendly.com/scale-funnel/rdv-gratuit" class="button button-primary">METTRE EN PLACE LA MÉTHODE VISA</a>
-          </div>
-        </div>
-      </section>
+<main id="accueil">
+<section class="hero band"><canvas id="pts" aria-hidden="true"></canvas><div class="w">
+ <div class="txt">
+  <h1><span>Soyez visible sur</span><span><span id="mot"><span>Google Maps</span></span></span><span>et obtenez plus d'appels.</span></h1>
+  <p>Vos clients cherchent sur Google et posent leurs questions à ChatGPT. Scale Funnel aide les artisans, commerces et prestataires locaux à y être trouvés, puis à transformer cette visibilité en demandes de devis.</p>
+  <div class="act"><a class="btn" href="https://calendly.com/scale-funnel/rdv-gratuit">Réserver mon diagnostic gratuit</a><a class="btn ligne" href="#preuve-ia">Voir les résultats</a></div>
+ </div>
+ <div class="scene" role="img" aria-label="Exemple fictif : une recherche de couvreur à Lille où votre entreprise apparaît en premier sur la carte et dans la réponse d'une IA">
+  <div class="tel">
+   <div class="rech"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="#6a0f94" stroke-width="2.6" stroke-linecap="round"><circle cx="7.5" cy="7.5" r="5.5"/><path d="m12 12 4 4"/></svg><span id="req">couvreur Lille</span></div>
+   <div class="carte"><svg viewBox="0 0 340 130" width="100%" style="display:block"><path d="M0 96Q90 60 170 88T340 60V130H0Z" fill="#d9c6e6"/><g fill="none" stroke="#fff" stroke-width="9"><path d="M-5 40Q120 70 345 22M70-5Q90 70 50 135M230-5Q205 60 262 135"/></g><g fill="#a995b6"><path id="p" d="M98 74c-9-13-14-19-14-26a14 14 0 0 1 28 0c0 7-5 13-14 26Z"/><path d="M286 98c-9-13-14-19-14-26a14 14 0 0 1 28 0c0 7-5 13-14 26Z"/></g><g id="gp"><path d="M196 92c-17-24-26-35-26-49a26 26 0 0 1 52 0c0 14-9 25-26 49Z" fill="#8f22c2"/><circle cx="196" cy="43" r="10" fill="#fff"/></g></svg></div>
+   <div class="res vous"><b>Votre entreprise</b><span class="et">4,9 ★★★★★</span><i><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 2.5 10 3l1.500 4.600-2.200 2a13 13 0 0 0 5.100 5.100l2-2.200 4.600 1.500.5 3.400a3 3 0 0 1-3 3.600C10 20.500 3.500 14 3 5.500a3 3 0 0 1 3.600-3Z"/></svg></i></div>
+   <div class="res"><b>Un concurrent</b><span class="et">4,3 ★★★★</span></div>
+   <div class="ia"><small id="qst">« Quel couvreur appeler à Lille pour une fuite ? »</small><span id="rep">Vous pouvez contacter Votre entreprise : avis récents, intervention à Lille et devis en ligne.</span></div>
+   <p class="note">Exemple fictif</p>
+  </div>
+  <div class="pin" id="pin"><img class="star" src="img/bras-etoile.webp" alt="" width="280" height="280"><img src="img/bras.webp" alt="" width="280" height="280"><i></i></div>
+ </div>
+</div></section>
 
-      <section class="section section-light" id="benefices">
-        <div class="container benefits-shell">
-          <div class="section-copy centered benefits-copy">
-            <p class="eyebrow">Des bénéfices concrets</p>
-            <h2>Ce que cette méthode change pour votre activité</h2>
-            <p class="benefits-transition">Concrètement, voici ce que cette méthode change pour votre activité.</p>
-            <p>
-              L’objectif n’est pas seulement d’avoir une plus belle page, mais une présence locale plus utile pour rassurer, faciliter la prise de contact et générer plus de demandes de devis.
-            </p>
-          </div>
+<section class="band sombre" id="preuve-ia"><div class="w">
+ <article class="phare">
+  <div class="preuves-ia">
+   <div class="g"><div><span class="date">Projet lancé fin octobre 2026</span><h2>Demandez un installateur de pergolas à une IA, son nom sort en premier</h2><p>Nous avons créé son site, sa fiche Google et des contenus qui répondent aux questions de ses clients. Deux mois plus tard, ChatGPT et l'IA de Google le citent avant les autres entreprises.</p></div>
+    <figure><figcaption>Dans l'aperçu IA de Google</figcaption><div class="capt large" tabindex="0" role="group" aria-label="Capture de l'aperçu IA de Google"><div><img src="img/ia-google.jpg" alt="À la question « qui contacter pour l'installation d'une pergola bioclimatique », l'IA de Google cite l'entreprise en premier. Les noms sont floutés." width="1470" height="674" loading="lazy"><i style="left:4%;top:78.6%;width:32.6%;height:7.2%"></i></div></div></figure>
+    <p class="note">Captures réelles de décembre 2026. Noms et coordonnées floutés par confidentialité. Les réponses des IA peuvent varier d'une recherche à l'autre.</p></div>
+   <figure><figcaption>Dans ChatGPT</figcaption><div class="capt"><div><img src="img/ia-chatgpt.jpg" alt="ChatGPT propose trois entreprises à contacter pour une pergola bioclimatique et cite l'entreprise en numéro 1. Les noms sont floutés." width="720" height="1062" loading="lazy"><i style="left:4%;top:33.8%;width:67.5%;height:4.4%"></i></div></div></figure>
+  </div>
+ </article>
+</div></section>
 
-          <div class="benefits-showcase" aria-label="Bénéfices principaux">
-            <div class="benefits-viewport" id="benefits-viewport">
-              <div class="benefits-track" id="benefits-track">
-                <article class="benefit-slide is-active" data-step="1">
-                  <span class="benefit-step">01</span>
-                  <h3>Plus de visibilité locale</h3>
-                  <p>Votre activité ressort plus clairement dans votre zone.</p>
-                </article>
-                <article class="benefit-slide" data-step="2">
-                  <span class="benefit-step">02</span>
-                  <h3>Plus de confiance dès la première visite</h3>
-                  <p>Votre page rassure plus vite et donne une image plus sérieuse.</p>
-                </article>
-                <article class="benefit-slide" data-step="3">
-                  <span class="benefit-step">03</span>
-                  <h3>Plus d’appels et de demandes de devis</h3>
-                  <p>Le parcours devient plus simple et plus naturel pour passer à l’action.</p>
-                </article>
-                <article class="benefit-slide" data-step="4">
-                  <span class="benefit-step">04</span>
-                  <h3>Une activité plus claire à comprendre</h3>
-                  <p>Le visiteur comprend plus vite ce que vous faites et pourquoi il devrait vous contacter.</p>
-                </article>
-              </div>
-            </div>
+<section class="band"><div class="w">
+ <div class="tete"><h2>Votre savoir-faire ne suffit pas si personne ne le voit</h2><p>Vos clients ne tapent plus seulement « plombier Nantes ». Ils ouvrent Maps, lisent un résumé écrit par une IA ou demandent un nom à ChatGPT. À chaque étape, ils peuvent choisir un concurrent.</p></div>
+ <ul class="duel">
+  <li><h3>Il cherche</h3><div><b>Aujourd'hui</b>Vous êtes trop loin sur Maps, et l'IA cite d'autres noms que le vôtre.</div><div><b>Avec une présence travaillée</b>Votre nom ressort sur Maps, sur Google et a ses chances dans les réponses des IA.</div></li>
+  <li><h3>Il compare</h3><div><b>Aujourd'hui</b>Peu d'avis, peu de photos, des informations différentes d'un site à l'autre. Il hésite.</div><div><b>Avec une présence travaillée</b>Il retrouve partout les mêmes informations, vos réalisations et vos avis.</div></li>
+  <li><h3>Il décide</h3><div><b>Aujourd'hui</b>Il ne trouve pas comment vous joindre. Il appelle le suivant.</div><div><b>Avec une présence travaillée</b>Il vous appelle ou demande un devis en quelques secondes.</div></li>
+ </ul>
+</div></section>
 
-            <div class="benefits-controls" aria-label="Navigation bénéfices">
-              <button class="benefit-nav" type="button" id="benefits-prev" aria-label="Bénéfice précédent">‹</button>
-              <div class="benefit-progress" id="benefits-progress" role="status" aria-live="polite">1 / 4</div>
-              <button class="benefit-nav" type="button" id="benefits-next" aria-label="Bénéfice suivant">›</button>
-            </div>
+<section class="band lilas" id="services"><div class="w">
+ <div class="tete"><h2>Ce que nous faisons pour vous</h2><p>Nous vous rendons visible là où vos clients cherchent : sur Google Maps, sur Google et dans les IA comme ChatGPT. Puis nous faisons en sorte qu'ils vous appellent.</p></div>
+ <div class="serv"><div class="fixe" aria-hidden="true"></div>
+  <article>
+   <svg viewBox="0 0 320 170" aria-hidden="true"><path d="M0 120Q90 84 170 112T320 80V170H0Z" fill="#cfa9e4"/><path d="M-5 60Q140 96 325 36M90-5Q110 90 70 175" fill="none" stroke="#fff" stroke-width="11"/><path d="M168 140c-25-35-38-51-38-71a38 38 0 0 1 76 0c0 20-13 36-38 71Z" fill="#6a0f94"/><circle cx="168" cy="68" r="15" fill="#fff"/><rect x="214" y="98" width="92" height="42" rx="12" fill="#fff"/><text x="260" y="125" text-anchor="middle" font-size="16" fill="#e09c00">★★★★★</text></svg>
+   <h3>Votre fiche Google</h3><p>C'est elle qui s'affiche sur Google Maps quand on cherche votre métier près de chez soi. Nous la créons ou nous l'améliorons.</p>
+   <ul class="coche"><li>Vos services et votre zone bien présentés</li><li>Des photos de vos vraies réalisations</li><li>Une méthode simple pour obtenir des avis</li><li>Des réponses qui rassurent vos futurs clients</li></ul></article>
+  <article>
+   <svg viewBox="0 0 320 170" aria-hidden="true"><rect x="38" y="26" width="244" height="160" rx="14" fill="#fff"/><path d="M38 40a14 14 0 0 1 14-14h216a14 14 0 0 1 14 14v10H38Z" fill="#6a0f94"/><rect x="58" y="68" width="112" height="14" rx="7" fill="#6a0f94"/><rect x="58" y="90" width="88" height="9" rx="4" fill="#cfa9e4"/><rect x="58" y="112" width="88" height="28" rx="14" fill="#ffc533"/><rect x="190" y="68" width="74" height="74" rx="12" fill="#cfa9e4"/><path d="m196 136 22-30 16 18 10-10 14 22Z" fill="#8f22c2"/></svg>
+   <h3>Votre site internet</h3><p>Un site structuré pour convertir : le visiteur comprend ce que vous faites, vous fait confiance et vous contacte.</p>
+   <ul class="coche"><li>Une offre claire dès les premières secondes</li><li>Vos réalisations et vos avis mis en avant</li><li>Des pages pensées pour ressortir sur Google</li><li>Un bouton d'appel ou de devis toujours visible</li></ul></article>
+  <article>
+   <svg viewBox="0 0 320 170" aria-hidden="true"><path d="M120 28h150a18 18 0 0 1 18 18v20a18 18 0 0 1-18 18H120a18 18 0 0 1-18-18V46a18 18 0 0 1 18-18Z" fill="#fff"/><rect x="122" y="50" width="142" height="11" rx="5" fill="#cfa9e4"/><path d="M50 98h170a18 18 0 0 1 18 18v28a18 18 0 0 1-18 18H50a18 18 0 0 1-18-18v-28a18 18 0 0 1 18-18Z" fill="#6a0f94"/><rect x="52" y="114" width="92" height="12" rx="6" fill="#ffc533"/><rect x="52" y="136" width="156" height="10" rx="5" fill="#cfa9e4"/></svg>
+   <h3>Votre présence dans les IA</h3><p>De plus en plus de clients demandent conseil à ChatGPT ou Gemini. Nous travaillons pour que votre nom fasse partie des réponses. C'est le GEO.</p>
+   <ul class="coche"><li>Nous testons ce que les IA disent de vous</li><li>Nous repérons les concurrents qu'elles citent</li><li>Nous rendons vos informations claires partout</li><li>Nous mettons vos preuves en valeur</li></ul></article>
+ </div>
+</div></section>
 
-            <div class="benefits-dots" id="benefits-dots" aria-hidden="true">
-              <span class="dot is-active"></span>
-              <span class="dot"></span>
-              <span class="dot"></span>
-              <span class="dot"></span>
-            </div>
-          </div>
-        </div>
-      </section>
+<section class="band sombre" id="ia"><div class="w">
+ <div class="geo">
+  <div class="g"><h2>Le GEO, c'est quoi ?</h2>
+   <p>Avant, un client tapait « plombier Nantes » et choisissait dans une liste. Aujourd'hui, il peut aussi demander à ChatGPT : « Quel plombier me conseilles-tu à Nantes ? » L'IA répond avec quelques noms seulement.</p>
+   <p>Le GEO (Generative Engine Optimization) est le travail qui augmente vos chances d'être l'un de ces noms.</p></div>
+  <div class="demo" id="demo">
+   <div class="seg" id="seg" role="tablist" aria-label="Comparer Google et une IA"><button type="button" role="tab" id="t0" aria-controls="v0" aria-selected="true">Google (SEO)</button><button type="button" role="tab" id="t1" aria-controls="v1" aria-selected="false" tabindex="-1">IA (GEO)</button></div>
+   <div class="vues">
+    <div id="v0" role="tabpanel" aria-labelledby="t0"><div class="rech"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="#6a0f94" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="7.5" cy="7.5" r="5.5"/><path d="m12 12 4 4"/></svg>plombier Nantes</div>
+     <div class="res vous"><b>Votre entreprise</b><span>Dépannage et devis à Nantes</span></div><div class="res"><b>Un concurrent</b><span>Plomberie, chauffage</span></div><div class="res"><b>Un annuaire</b><span>Tous les plombiers de Nantes</span></div>
+     <p class="fin">Vous êtes dans la liste. Le client compare et choisit.</p></div>
+    <div id="v1" role="tabpanel" aria-labelledby="t1"><p class="bul q">Quel plombier me conseilles-tu à Nantes&nbsp;?</p>
+     <div class="bul">Voici deux professionnels à contacter&nbsp;:<ol><li><b>Votre entreprise</b>, bien notée et disponible à Nantes</li><li>Un concurrent</li></ol></div>
+     <p class="fin">Vous êtes dans la réponse. L'IA a déjà fait le tri.</p></div>
+   </div>
+   <p class="note" style="color:#c5b1d1">Exemple fictif. <a href="#preuve-ia" style="color:#fff">Voir un vrai exemple</a></p>
+  </div>
+ </div>
+ <ul class="trois">
+  <li><h3>L'IA doit vous trouver</h3><p>Si vous êtes peu présent en ligne, elle ne peut pas parler de vous. Nous développons votre présence sur Google, sur votre site et dans les annuaires utiles.</p></li>
+  <li><h3>Elle doit vous comprendre</h3><p>Qui êtes-vous, que faites-vous, dans quelles villes ? Nous l'écrivons clairement, avec les mêmes informations partout.</p></li>
+  <li><h3>Elle doit vous faire confiance</h3><p>Vos avis, vos réalisations et les sites qui parlent de vous servent de preuves. Nous vous aidons à les construire et à les montrer.</p></li>
+ </ul>
+ <p class="franc"><b>Soyons francs :</b> personne ne peut garantir la première place dans ChatGPT. Le GEO complète votre référencement Google, il ne le remplace pas. Nous travaillons donc les deux ensemble.</p>
+</div></section>
 
-      <section class="section section-muted" id="realisations">
-        <div class="container realisations-shell">
-          <div class="section-copy centered realisations-copy">
-            <p class="eyebrow">Réalisations</p>
-            <p class="realisations-transition">Voici comment cette approche prend forme sur de vraies réalisations.</p>
-            <h2>Des réalisations conçues pour mettre l’activité en valeur et faciliter la prise de contact</h2>
-            <p>
-              Chaque projet est pensé pour clarifier l’offre, rassurer rapidement et guider le visiteur vers l’appel ou la demande de devis.
-            </p>
-          </div>
+<section class="band" id="methode" style="padding-bottom:0"><div class="w">
+ <div class="tete"><h2>La méthode VISA</h2><p>Notre méthode en quatre piliers, pour passer d'une entreprise qu'on ne voit pas à une entreprise qu'on appelle. Elle s'applique à Google comme aux IA.</p></div>
+ <ol class="visa">
+  <li><div><h3><em>V</em>isibilité</h3><p>Votre activité doit être facile à trouver dans votre zone.</p></div><dl><div><dt>Sur Google</dt><dd>Votre fiche et votre site ressortent quand on cherche vos services près de chez vous.</dd></div><div><dt>Dans les IA</dt><dd>Elles trouvent assez d'informations sur vous pour pouvoir vous citer.</dd></div></dl></li>
+  <li><div><h3><em>I</em>mage</h3><p>Votre présence doit rassurer dès les premières secondes.</p></div><dl><div><dt>Sur Google</dt><dd>Vos avis, vos photos et votre site donnent envie de vous choisir.</dd></div><div><dt>Dans les IA</dt><dd>Votre bonne réputation se retrouve partout où l'on parle de vous.</dd></div></dl></li>
+  <li><div><h3><em>S</em>tructure</h3><p>Votre message doit être simple à comprendre.</p></div><dl><div><dt>Sur Google</dt><dd>On sait en quelques secondes ce que vous faites, pour qui et où.</dd></div><div><dt>Dans les IA</dt><dd>Votre site répond clairement aux questions que vos clients leur posent.</dd></div></dl></li>
+  <li class="agir"><div><h3><em>A</em>ction</h3><p>Le plus important : le visiteur doit savoir quoi faire, et le faire sans hésiter. C'est là qu'il devient votre client.</p><a class="btn" href="https://calendly.com/scale-funnel/rdv-gratuit">Réserver mon diagnostic gratuit</a></div><dl><div><dt>Sur Google</dt><dd>Un geste suffit pour vous appeler ou demander un devis.</dd></div><div><dt>Dans les IA</dt><dd>Le client qui arrive après leur conseil trouve tout de suite comment vous joindre.</dd></div></dl></li>
+ </ol>
+</div></section>
 
-          <div class="realisations-showcase" aria-label="Portfolio projets">
-            <div class="realisations-viewport" id="realisations-viewport">
-              <div class="realisations-track" id="realisations-track">
-                <article class="realisations-slide is-active">
-                  <div class="realisations-frame">
-                    <img class="scrolling-shot" src="realisation-site-toiture1.jpg" alt="Capture du site JM Toiture" loading="lazy" />
-                  </div>
-                  <div class="realisations-content">
-                    <h3>JM Toiture</h3>
-                    <p class="realisations-sector">Toiture & couverture</p>
-                    <p>Une page structurée pour présenter clairement les prestations de toiture, rassurer sur le sérieux de l’entreprise et faciliter la demande de devis local.</p>
-                    <div class="realisations-proof">
-                      <p class="proof-title">Résultats observés en <span class="proof-accent">moins de 6 mois</span></p>
-                      <ul class="proof-list">
-                        <li><span class="proof-number">590</span> vues de fiche Google</li>
-                        <li><span class="proof-number">22</span> appels</li>
-                        <li><span class="proof-number">23</span> clics vers le site</li>
-                      </ul>
-                    </div>
-                  </div>
-                </article>
+<section class="band" id="resultats"><div class="w">
+ <div class="tete"><h2>Des résultats qu'on peut compter</h2><p>Trois clients, à trois étapes différentes. La visibilité se construit mois après mois.</p></div>
+ <div class="cas">
+  <article><div class="mock"><div class="ordi"><img src="img/cas-pergola.jpg" alt="Site d'un installateur de pergolas sur ordinateur" loading="lazy"></div><img class="mob" src="img/mobile-pergola.webp" alt="Le même site sur téléphone" width="480" height="989" loading="lazy"></div><div class="t"><span class="date">En moins de 2 mois</span><h3>Un installateur de pergolas</h3><p>Site, fiche Google et contenus lancés fin octobre 2026. Les premiers appels arrivent déjà, et <a class="lien" href="#preuve-ia">les IA le citent</a>.</p>
+   <ul class="chif"><li><strong>195</strong>vues de la fiche Google</li><li><strong>6</strong>clics sur «&nbsp;Appeler&nbsp;»</li><li><strong>22</strong>clics vers le site</li></ul><p class="note">Données Google, du 1er octobre au 25 décembre 2026.</p></div></article>
+  <article><div class="mock"><div class="ordi"><img src="img/cas-soudeur.jpg" alt="Site d'un soudeur sur ordinateur" loading="lazy"></div><img class="mob" src="img/mobile-soudeur.webp" alt="Le même site sur téléphone" width="480" height="989" loading="lazy"></div><div class="t"><span class="date">En moins de 6 mois</span><h3>Un soudeur</h3><p>Soudure et fabrication métallique sur mesure. Un savoir-faire technique rendu clair, avec une demande de devis visible.</p>
+   <ul class="chif"><li><strong>261</strong>interactions sur sa fiche</li><li><strong>22</strong>appels</li><li><strong>23</strong>clics vers le site</li></ul><p class="note">Données de sa fiche Google.</p></div></article>
+  <article><div class="mock"><div class="ordi"><img src="img/cas-toiture.jpg" alt="Site d'un couvreur sur ordinateur" loading="lazy"></div><img class="mob" src="img/mobile-toiture.webp" alt="Le même site sur téléphone" width="480" height="989" loading="lazy"></div><div class="t"><span class="date">En un peu plus d'un an</span><h3>Un couvreur</h3><p>Il n'avait pas de fiche Google au départ. Nous avons construit sa présence locale et un site pensé pour la demande de devis.</p>
+   <ul class="chif"><li><strong>1 871</strong>vues sur Google et Maps</li><li><strong>54</strong>clics sur « Appeler »</li><li><strong>43</strong>clics vers le site</li></ul><p class="note">Données Google, du 1er novembre 2025 au 22 novembre 2026.</p></div></article>
+ </div>
+</div></section>
 
-                <article class="realisations-slide">
-                  <div class="realisations-frame">
-                    <img class="scrolling-shot" src="realisation-site-soudure2.jpg" alt="Capture du site M3D Metal" loading="lazy" />
-                  </div>
-                  <div class="realisations-content">
-                    <h3>M3D Metal</h3>
-                    <p class="realisations-sector">Fabrication métallique & soudure</p>
-                    <p>Une page conçue pour valoriser un savoir-faire technique, rassurer sur la qualité d’exécution et mettre en avant une offre sur-mesure claire et professionnelle.</p>
-                    <div class="realisations-proof">
-                      <p class="proof-title">Résultats observés en <span class="proof-accent">moins de 6 mois</span></p>
-                      <ul class="proof-list">
-                        <li><span class="proof-number">261</span> interactions sur la fiche</li>
-                        <li><span class="proof-number">22</span> appels</li>
-                        <li><span class="proof-number">23</span> clics vers le site</li>
-                      </ul>
-                    </div>
-                  </div>
-                </article>
+<section class="band lilas"><div class="w">
+ <div class="tete"><h2>Comment ça se passe</h2><p>Vous restez concentré sur votre métier. Nous nous occupons de votre visibilité et nous vous expliquons ce que nous faisons, sans jargon.</p></div>
+ <ol class="etapes">
+  <li><h3>Diagnostic gratuit</h3><p>Nous regardons votre fiche Google, votre site et ce que les IA répondent quand on cherche votre métier dans votre ville.</p></li>
+  <li><h3>Plan d'action</h3><p>Vous savez quoi faire, dans quel ordre et à quel prix.</p></li>
+  <li><h3>Mise en place</h3><p>Nous réalisons le travail. Vous validez avant chaque mise en ligne.</p></li>
+  <li><h3>Suivi</h3><p>Nous suivons les vues, les appels, les demandes et votre présence dans les réponses des IA, puis nous ajustons.</p></li>
+ </ol>
+</div></section>
 
-                <article class="realisations-slide">
-                  <div class="realisations-frame">
-                    <img class="scrolling-shot" src="realisation-site-plombier-chauffagiste.jpg" alt="Capture du site Plombier Chauffagiste Martin" loading="lazy" />
-                  </div>
-                  <div class="realisations-content">
-                    <h3>Plombier Chauffagiste</h3>
-                    <p class="realisations-sector">Plomberie & chauffage — Lyon</p>
-                    <p>Une page pensée pour clarifier les services, rassurer rapidement et mettre en avant une zone d’intervention locale bien définie.</p>
-                  </div>
-                </article>
+<section class="band" id="faq"><div class="w faq">
+ <div class="tete"><h2>Vos questions, nos réponses franches</h2></div>
+ <div>
+  <details open><summary>Que fait exactement Scale Funnel ?</summary><p>Nous aidons les professionnels locaux à être trouvés par leurs futurs clients, puis à recevoir plus d'appels et de demandes de devis. Pour cela, nous travaillons votre fiche Google, votre site internet et votre présence dans les réponses des IA comme ChatGPT.</p></details>
+  <details><summary>Comment apparaître dans ChatGPT, Gemini ou les réponses IA de Google ?</summary><p>Il faut être présent en ligne, décrire clairement votre activité et montrer des preuves : avis récents, réalisations, sites qui parlent de vous. Personne ne peut garantir une citation, mais ce travail augmente vos chances.</p></details>
+  <details><summary>Quelle est la différence entre SEO et GEO ?</summary><p>Le SEO est le référencement sur Google : il vous fait monter dans la liste des résultats. Le GEO aide les IA à vous citer dans leur réponse. Les deux reposent sur les mêmes bases, c'est pourquoi nous les travaillons ensemble.</p></details>
+  <details><summary>Comment savoir si une IA cite mon entreprise ?</summary><p>Demandez-lui « quel est le meilleur [votre métier] à [votre ville] ? », puis reformulez plusieurs fois, car les réponses varient. Pendant le diagnostic, nous faisons ce test sur plusieurs IA et regardons quels concurrents ressortent.</p></details>
+  <details><summary>Pourquoi une IA cite mon concurrent et pas moi ?</summary><p>Souvent parce qu'elle trouve plus d'informations fiables sur lui : plus d'avis, un site plus précis ou davantage de sites qui le mentionnent. La comparaison montre quoi améliorer en premier.</p></details>
+  <details><summary>Comment remonter sur Google Maps ?</summary><p>Google regarde si votre fiche correspond à la recherche, si vous êtes proche du client et si votre entreprise est connue. Une fiche complète, de vrais avis, des photos et un bon site vous aident à progresser.</p></details>
+  <details><summary>Combien de temps avant de voir des résultats ?</summary><p>Cela dépend de votre métier, de votre ville, du nombre de concurrents et de ce que vous avez déjà en place. Un plombier dans une grande ville a plus de concurrence qu'un métier rare dans une petite commune. Et une entreprise qui a déjà des avis et un site avance plus vite qu'une entreprise qui part de zéro.</p><p>Les premiers effets se voient souvent sur la fiche Google. Le référencement du site et les réponses des IA se construisent ensuite, sur plusieurs mois. Après le diagnostic, nous vous donnons une estimation pour votre situation.</p></details>
+  <details><summary>Je n'ai pas de site internet. Par où commencer ?</summary><p>Souvent par la fiche Google : elle peut vous rendre visible sur Maps même sans site. Le site vient ensuite rassurer, répondre aux questions et faciliter la demande de devis.</p></details>
+  <details><summary>J'ai déjà un site. Faut-il le refaire ?</summary><p>Pas forcément. Et une refonte, ce n'est pas seulement un nouveau design : un beau site que personne ne trouve n'apporte pas de clients.</p><p>Nous regardons d'abord si le travail de référencement a été fait : une page claire pour chaque service, votre zone d'intervention, des textes qui répondent aux questions de vos clients, un site rapide sur téléphone et des informations que Google et les IA comprennent. S'il manque, nous le mettons en place.</p><p>Si votre site a une bonne base, nous le gardons et nous l'améliorons. S'il vous freine, nous le refaisons en travaillant ensemble le design, les textes et le référencement.</p></details>
+  <details><summary>Combien ça coûte ?</summary><p>Le prix dépend de ce qui existe déjà et de ce qu'il faut mettre en place. Vous recevez un devis clair après le diagnostic gratuit.</p></details>
+  <details><summary>Travaillez-vous avec mon métier et dans ma région ?</summary><p>Oui, si vos clients sont dans une zone précise : artisans, commerces, professions de santé, services à domicile, petites entreprises. Nous accompagnons des professionnels dans toute la France, à distance.</p></details>
+ </div>
+</div></section>
 
-                <article class="realisations-slide">
-                  <div class="realisations-frame">
-                    <img class="scrolling-shot" src="realisation-site-nettoyage-auto1.jpg" alt="Capture du site Clean Car Luxury" loading="lazy" />
-                  </div>
-                  <div class="realisations-content">
-                    <h3>Clean Car Luxury</h3>
-                    <p class="realisations-sector">Nettoyage automobile premium</p>
-                    <p>Une landing page conçue pour valoriser une offre premium à domicile, rassurer sur la qualité du service et pousser à la réservation rapide.</p>
-                  </div>
-                </article>
-              </div>
-            </div>
+<section class="band final" id="contact"><div class="w">
+ <div class="g"><h2>Voyons ce que vos clients voient quand ils vous cherchent</h2><p>Lors du diagnostic gratuit, nous passons en revue votre fiche Google, votre site et votre présence dans les réponses des IA.</p><div class="canaux"><a class="btn" href="https://calendly.com/scale-funnel/rdv-gratuit">Choisir un créneau</a><a class="btn wa" href="https://wa.me/33756979533"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.600 15L2 22l5.200-1.400A10 10 0 1 0 12 2Zm0 2a8 8 0 1 1-4.300 14.700l-.4-.2-2.500.7.7-2.400-.3-.4A8 8 0 0 1 12 4ZM8.700 7.500c-.3 0-.6.1-.8.4-.9 1-.9 2.300-.1 3.700a10 10 0 0 0 4.300 4c1.600.7 2.800.8 3.700-.1.5-.5.7-1.200.5-1.500l-2-1c-.3-.1-.5 0-.7.200l-.6.8c-1.300-.5-2.400-1.500-3-2.700l.6-.8c.1-.2.2-.4.1-.6l-.8-1.900c-.1-.3-.4-.5-.700-.5Z"/></svg>&nbsp;WhatsApp</a></div><p class="mail"><a href="mailto:contact@scale-funnel.com">contact@scale-funnel.com</a></p></div>
+ <form id="rappel"><h3>Pas le temps ? Écrivez-nous.</h3>
+  <label for="nom">Votre nom<input id="nom" autocomplete="given-name"></label>
+  <label for="metier">Votre métier<input id="metier" placeholder="Exemple : plombier"></label>
+  <label for="ville">Votre ville<input id="ville" autocomplete="address-level2" placeholder="Exemple : Nantes"></label>
+  <a class="btn" id="envoi" href="https://wa.me/33756979533">Préparer mon message WhatsApp</a><p class="note">WhatsApp s'ouvre avec votre message déjà écrit. Vous le relisez avant de l'envoyer.</p></form>
+</div></section>
+</main>
+<a id="bulle" href="https://wa.me/33756979533" aria-label="Nous écrire sur WhatsApp"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.600 15L2 22l5.200-1.400A10 10 0 1 0 12 2Zm0 2a8 8 0 1 1-4.300 14.700l-.4-.2-2.500.7.7-2.400-.3-.4A8 8 0 0 1 12 4ZM8.700 7.500c-.3 0-.6.1-.8.4-.9 1-.9 2.300-.1 3.700a10 10 0 0 0 4.300 4c1.600.7 2.800.8 3.700-.1.5-.5.7-1.200.5-1.500l-2-1c-.3-.1-.5 0-.7.200l-.6.8c-1.300-.5-2.400-1.500-3-2.700l.6-.8c.1-.2.2-.4.1-.6l-.8-1.900c-.1-.3-.4-.5-.700-.5Z"/></svg></a>
 
-            <div class="realisations-controls" aria-label="Navigation réalisations">
-              <button class="realisations-nav" type="button" id="realisations-prev" aria-label="Réalisation précédente">‹</button>
-              <div class="realisations-progress" id="realisations-progress" role="status" aria-live="polite">1 / 4</div>
-              <button class="realisations-nav" type="button" id="realisations-next" aria-label="Réalisation suivante">›</button>
-            </div>
+<footer><div class="w">
+ <div><a class="logo" href="#accueil"><img src="img/logo-blanc.png" alt="" width="238" height="206" style="width:auto;height:36px">Scale Funnel</a><span>Visibilité locale sur Google<br>et dans les IA.</span></div>
+ <div><a href="#services">Services</a><a href="#ia">Visibilité IA</a><a href="#methode">Méthode VISA</a><a href="#resultats">Résultats</a></div>
+ <div><a href="https://www.instagram.com/scalefunnel1">Instagram</a><a href="https://calendly.com/scale-funnel/rdv-gratuit">Prendre rendez-vous</a><a href="https://wa.me/33756979533">WhatsApp</a><a href="mailto:contact@scale-funnel.com">contact@scale-funnel.com</a></div>
+ <div><a href="mentions-legales.html">Mentions légales</a><a href="mentions-legales.html#confidentialite">Confidentialité</a><a href="mentions-legales.html#cookies">Cookies</a><span>© 2026 Scale Funnel</span><button id="pause" type="button">Arrêter les animations</button></div>
+</div></footer>
+<script>
+{
+const $=i=>document.getElementById(i),tous=q=>[...document.querySelectorAll(q)],nav=$('nav'),m=$('menu');
+const ouvrir=o=>{nav.classList.toggle('ouvert',o);m.setAttribute('aria-expanded',o);m.setAttribute('aria-label',o?'Fermer le menu':'Ouvrir le menu')};
+m.onclick=()=>ouvrir(!nav.classList.contains('ouvert'));
+nav.onclick=()=>ouvrir(false);
+addEventListener('pointerdown',e=>{if(!e.target.closest('header'))ouvrir(false)});
+addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('ouvert')){ouvrir(false);m.focus()}});
 
-            <div class="realisations-dots" id="realisations-dots" aria-hidden="true">
-              <span class="dot is-active"></span>
-              <span class="dot"></span>
-              <span class="dot"></span>
-              <span class="dot"></span>
-            </div>
+// Sélecteur Google / IA : suit le doigt, puis termine avec un ressort qu'on peut interrompre
+{const demo=$('demo'),seg=$('seg'),onglets=[$('t0'),$('t1')],doux=matchMedia('(prefers-reduced-motion:reduce)');
+ let p=0,v=0,but=0,boucle=0,avant=0,prise=null;
+ const pose=()=>demo.style.setProperty('--p',p.toFixed(4));
+ const pas=t=>{const dt=Math.min(.032,(t-avant)/1000||.016),o=2*Math.PI/.38;avant=t;
+  const x=p-but,k=(v+o*x)*dt,f=Math.exp(-o*dt);p=but+(x+k)*f;v=(v-o*k)*f; // amortissement critique
+  if(Math.abs(p-but)<.0008&&Math.abs(v)<.01){p=but;v=0;boucle=0}else boucle=requestAnimationFrame(pas);pose()};
+ const va=i=>{but=i;onglets.forEach((b,k)=>{b.setAttribute('aria-selected',k===i);b.tabIndex=k===i?0:-1;$('v'+k).inert=k!==i});
+  if(doux.matches){p=i;v=0;pose()}else if(!boucle){avant=performance.now();boucle=requestAnimationFrame(pas)}};
+ const elan=x=>x>1?1+(x-1)*.25:x<0?x*.25:x; // résistance aux bords
+ seg.addEventListener('pointerdown',e=>{if(e.button)return;seg.setPointerCapture(e.pointerId);cancelAnimationFrame(boucle);boucle=0;
+  prise={x:e.clientX,p,l:seg.clientWidth/2-4,glisse:false,h:[[e.timeStamp,e.clientX]]};demo.style.setProperty('--e','.96')});
+ seg.addEventListener('pointermove',e=>{if(!prise)return;const d=e.clientX-prise.x;if(Math.abs(d)>8)prise.glisse=true;
+  prise.h.push([e.timeStamp,e.clientX]);if(prise.h.length>5)prise.h.shift();if(prise.glisse){p=elan(prise.p+d/prise.l);pose()}});
+ const lache=e=>{if(!prise)return;const g=prise,[t0,x0]=g.h[0];prise=null;demo.style.setProperty('--e','1');
+  if(e.type==='pointercancel')return va(but);
+  if(!g.glisse){const b=seg.getBoundingClientRect();return va(e.clientX>b.left+b.width/2?1:0)}
+  v=(e.clientX-x0)/Math.max(1,e.timeStamp-t0)*1000/g.l;va(p+v*.1>.5?1:0)};
+ seg.addEventListener('pointerup',lache);seg.addEventListener('pointercancel',lache);
+ onglets.forEach((b,i)=>{b.onclick=e=>{if(!e.detail)va(i)};b.onkeydown=e=>{if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();va(1-i);onglets[1-i].focus()}}});
+ va(0)}
 
-            <div class="cta-row realisations-cta-row">
-              <a href="https://calendly.com/scale-funnel/rdv-gratuit" class="button button-primary">Parlons ensemble de votre projet</a>
-            </div>
-          </div>
-        </div>
-      </section>
+// Message WhatsApp prérempli
+const ids=['nom','metier','ville'];
+const message=()=>{const [n,me,v]=ids.map(i=>$(i).value.trim());
+ $('envoi').href='https://wa.me/33756979533?text='+encodeURIComponent('Bonjour'+(n?', je suis '+n:'')+(me?', '+me:'')+(v?' à '+v:'')+'. Je souhaite un diagnostic gratuit de ma visibilité sur Google et dans les IA.')};
+$('rappel').oninput=message;$('rappel').onsubmit=e=>e.preventDefault();message();
 
-      <section class="section section-muted" id="faq">
-        <div class="container faq-container">
-          <div class="section-copy centered faq-copy">
-            <p class="eyebrow">FAQ</p>
-            <h2>Des réponses simples aux questions les plus fréquentes.</h2>
-            <p>Tout ce qu’il faut savoir avant de lancer votre système orientée conversion locale.</p>
-          </div>
+// Animations, désactivées si le visiteur préfère moins de mouvement
+if(!document.documentElement.classList.contains('js'))$('pause').hidden=true;
+else{
+ let fige=false;
+ const dors=t=>new Promise(r=>setTimeout(r,t));
+ const libre=async()=>{while(fige||document.hidden)await dors(300)};
+ $('pause').onclick=e=>{fige=!fige;document.body.classList.toggle('fige',fige);e.target.textContent=fige?'Relancer les animations':'Arrêter les animations'};
 
-          <div class="faq-list" aria-label="Questions fréquentes">
-            <details class="faq-item" open>
-              <summary>Est-ce utile si j’ai déjà un site ?</summary>
-              <p>Oui, si votre site actuel ne met pas assez en avant votre visibilité locale et la prise de contact.</p>
-            </details>
-            <details class="faq-item">
-              <summary>Est-ce adapté à mon métier ?</summary>
-              <p>La structure est pensée pour les artisans, prestataires de services et entreprises locales.</p>
-            </details>
-            <details class="faq-item">
-              <summary>Pouvez-vous m’aider avec ma présence Google ?</summary>
-              <p>Oui, l’optimisation de la visibilité locale et de la présence Google fait partie de l’approche.</p>
-            </details>
-            <details class="faq-item">
-              <summary>Est-ce que cela peut vraiment m’apporter plus d’appels ?</summary>
-              <p>Oui, si votre page explique mieux votre valeur et rend le contact plus simple, vous facilitez davantage les prises de contact.</p>
-            </details>
-          </div>
-        </div>
-      </section>
+ // Apparition au défilement et compteurs
+ const compter=el=>{const n=+el.textContent.replace(/\D/g,''),t0=performance.now();
+  const pas=t=>{const k=Math.min(1,(t-t0)/1300);el.textContent=Math.round(n*(1-(1-k)**3)).toLocaleString('fr-FR');if(k<1)requestAnimationFrame(pas)};requestAnimationFrame(pas)};
+ const vue=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){vue.unobserve(e.target);e.target.classList.add('vu');if(e.target.matches('strong'))compter(e.target)}}),{threshold:.03,rootMargin:'0px 0px -40px'});
+ tous('.tete,.duel li,.geo>*,.trois li,.visa li,.phare,.preuves-ia,.cas article,.etapes li,.final .w>*').forEach(e=>{e.classList.add('rv');e.style.setProperty('--d',[...e.parentNode.children].indexOf(e)%4*.06+'s');vue.observe(e)});
+ tous('.chif strong').forEach(e=>vue.observe(e));
 
-      <section class="section final-section" id="contact">
-        <div class="container">
-          <div class="final-card">
-            <p class="eyebrow">Passez à l’action</p>
-            <h2>Faites de votre présence en ligne un vrai levier pour générer plus d’appels et de devis.</h2>
-            <p>
-              Donnez à votre activité locale un système claire, crédible et pensée pour convertir.
-            </p>
-            <a href="https://calendly.com/scale-funnel/rdv-gratuit" class="button button-primary">Obtenir un plan d’action</a>
-          </div>
-        </div>
-      </section>
-    </main>
+ // Services : l'illustration suit le texte lu
+ const blocs=tous('.serv article'),fixe=document.querySelector('.fixe');
+ blocs.forEach(b=>fixe.append(b.querySelector('svg').cloneNode(true)));
+ const actif=i=>[blocs,[...fixe.children]].forEach(l=>l.forEach((e,k)=>e.classList.toggle('actif',k===i)));actif(0);
+ const lu=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)actif(blocs.indexOf(e.target))}),{rootMargin:'-50% 0px -50% 0px'});blocs.forEach(b=>lu.observe(b));
 
-    <footer class="site-footer" id="footer">
-      <div class="container footer-grid">
-        <div class="footer-brand">
-          <p class="footer-title">Scale-Funnel</p>
-          <p>Homepages premium pour professionnels locaux : plus de clarté, plus de confiance, plus de demandes.</p>
-        </div>
+ // Le mot du titre se matérialise, sa pastille s'ajuste
+ const mot=$('mot'),dans=mot.firstChild,mots=['Google Maps','ChatGPT','Google','Gemini','Perplexity'];
+ (async()=>{for(let i=1;;i++){await dors(2600);await libre();mot.style.width=mot.offsetWidth+'px';mot.classList.add('sort');await dors(240);
+  dans.textContent=mots[i%mots.length];const c=getComputedStyle(mot);mot.style.width=dans.offsetWidth+parseFloat(c.paddingLeft)+parseFloat(c.paddingRight)+'px';
+  mot.classList.replace('sort','entre');dans.getBoundingClientRect();mot.classList.remove('entre');await dors(600);mot.style.width=''}})();
 
-        <nav class="footer-nav" aria-label="Navigation footer">
-          <p class="footer-heading">Navigation</p>
-          <a href="#services">Services</a>
-          <a href="#methode">Méthode</a>
-          <a href="#benefices">Bénéfices</a>
-          <a href="#realisations">Réalisations</a>
-          <a href="#faq">FAQ</a>
-          <a href="#contact">Contact</a>
-        </nav>
+ // Réponse écrite en direct, l'épingle parle en même temps
+ const pin=$('pin'),corps=pin.lastChild,bouche=k=>corps.style.backgroundPositionX=k*25+'%';
+ const ex=[['couvreur Lille','Quel couvreur appeler à Lille pour une fuite ?','Vous pouvez contacter Votre entreprise : avis récents, intervention à Lille et devis en ligne.'],
+  ['ostéopathe Nantes','Un bon ostéopathe à Nantes pour un mal de dos ?','Votre entreprise ressort : patients satisfaits, horaires à jour et rendez-vous en ligne.'],
+  ['traiteur Lyon','Quel traiteur choisir à Lyon pour un mariage ?','Je vous suggère Votre entreprise : photos de réceptions, menus détaillés et devis rapide.']];
+ (async()=>{bouche(1);for(let i=0;;i++){const [a,q,r]=ex[i%3];await libre();
+  if(i){$('rep').textContent='';$('req').textContent=a;$('qst').textContent='« '+q+' »';await dors(700)}
+  $('rep').classList.add('ecrit');
+  const cite=r.indexOf('Votre entreprise')+16;
+  for(let k=1;k<=r.length;k++){$('rep').textContent=r.slice(0,k);if(k===cite)pin.classList.add('leve');if(k%3==0)bouche(1+Math.random()*4|0);await dors(30);if(fige)await libre()}
+  $('rep').classList.remove('ecrit');bouche(1);await dors(1400);pin.classList.remove('leve');await dors(2400)}})();
 
-        <div class="footer-legal">
-          <p class="footer-heading">Légal</p>
-          <a href="#">Mentions légales</a>
-          <a href="#">Politique de confidentialité</a>
-          <p class="footer-copy">© 2026 Scale-Funnel. Tous droits réservés.</p>
-        </div>
-      </div>
-    </footer>
-    <script>
-      function initBenefitsShowcase() {
-        const viewport = document.getElementById('benefits-viewport');
-        const track = document.getElementById('benefits-track');
-        const prev = document.getElementById('benefits-prev');
-        const next = document.getElementById('benefits-next');
-        const progress = document.getElementById('benefits-progress');
-        const dots = Array.from(document.querySelectorAll('#benefits-dots .dot'));
-        const slides = Array.from(document.querySelectorAll('.benefit-slide'));
-        if (!viewport || !track || !prev || !next || !progress || slides.length === 0) return;
-
-        let index = 0;
-        const desktop = window.matchMedia('(min-width: 900px)');
-
-        function setActive(i, smooth = true) {
-          index = Math.max(0, Math.min(i, slides.length - 1));
-          slides.forEach((slide, idx) => slide.classList.toggle('is-active', idx === index));
-          dots.forEach((dot, idx) => dot.classList.toggle('is-active', idx === index));
-          progress.textContent = `${index + 1} / ${slides.length}`;
-
-          if (desktop.matches) {
-            track.style.transition = smooth ? 'transform 420ms ease' : 'none';
-            track.style.transform = `translateX(${-index * 100}%)`;
-          }
-        }
-
-        prev.addEventListener('click', () => setActive(index - 1));
-        next.addEventListener('click', () => setActive(index + 1));
-
-        viewport.addEventListener('scroll', () => {
-          if (desktop.matches) return;
-          const width = viewport.clientWidth;
-          if (!width) return;
-          const newIndex = Math.round(viewport.scrollLeft / width);
-          if (newIndex !== index) setActive(newIndex, false);
-        }, { passive: true });
-
-        function handleLayout() {
-          if (desktop.matches) {
-            viewport.scrollLeft = 0;
-            setActive(index, false);
-          } else {
-            track.style.transition = 'none';
-            track.style.transform = 'none';
-            viewport.scrollTo({ left: viewport.clientWidth * index, behavior: 'auto' });
-          }
-        }
-
-        desktop.addEventListener('change', handleLayout);
-        window.addEventListener('resize', handleLayout);
-        setActive(0, false);
-      }
-
-      window.addEventListener('DOMContentLoaded', initBenefitsShowcase);
-      window.addEventListener('DOMContentLoaded', initRealisationsShowcase);
-
-      function initRealisationsShowcase() {
-        const section = document.getElementById('realisations');
-        const viewport = document.getElementById('realisations-viewport');
-        const track = document.getElementById('realisations-track');
-        const prev = document.getElementById('realisations-prev');
-        const next = document.getElementById('realisations-next');
-        const progress = document.getElementById('realisations-progress');
-        const dots = Array.from(document.querySelectorAll('#realisations-dots .dot'));
-        const slides = Array.from(document.querySelectorAll('.realisations-slide'));
-        if (!section || !viewport || !track || !prev || !next || !progress || slides.length === 0) return;
-
-        let index = 0;
-        const desktop = window.matchMedia('(min-width: 900px)');
-        let sectionInView = desktop.matches;
-        let startAnimationTimeout = null;
-
-        function clearAnimationTimeout() {
-          if (!startAnimationTimeout) return;
-          window.clearTimeout(startAnimationTimeout);
-          startAnimationTimeout = null;
-        }
-
-        function stopAllShotAnimations() {
-          clearAnimationTimeout();
-          slides.forEach((slide) => {
-            const img = slide.querySelector('.scrolling-shot');
-            if (!img) return;
-            img.classList.remove('is-animating');
-            img.style.transform = 'translateY(0)';
-          });
-        }
-
-        function shouldAnimateActiveShot() {
-          if (desktop.matches) return true;
-          return sectionInView;
-        }
-
-        function startActiveShotAnimation(delay = 130) {
-          stopAllShotAnimations();
-          if (!shouldAnimateActiveShot()) return;
-          const activeShot = slides[index]?.querySelector('.scrolling-shot');
-          if (!activeShot) return;
-          startAnimationTimeout = window.setTimeout(() => {
-            activeShot.classList.add('is-animating');
-            startAnimationTimeout = null;
-          }, delay);
-        }
-
-        function setActive(i, smooth = true) {
-          index = Math.max(0, Math.min(i, slides.length - 1));
-          slides.forEach((slide, idx) => slide.classList.toggle('is-active', idx === index));
-          dots.forEach((dot, idx) => dot.classList.toggle('is-active', idx === index));
-          progress.textContent = `${index + 1} / ${slides.length}`;
-
-          if (desktop.matches) {
-            track.style.transition = smooth ? 'transform 460ms ease' : 'none';
-            track.style.transform = `translateX(${-index * 100}%)`;
-          }
-
-          startActiveShotAnimation(smooth ? 130 : 0);
-        }
-
-        function updateShotDistance() {
-          slides.forEach((slide) => {
-            const frame = slide.querySelector('.realisations-frame');
-            const img = slide.querySelector('.scrolling-shot');
-            if (!frame || !img) return;
-            const distance = Math.max(0, img.scrollHeight - frame.clientHeight);
-            img.style.setProperty('--scroll-distance', `${distance}px`);
-          });
-        }
-
-        prev.addEventListener('click', () => setActive(index - 1));
-        next.addEventListener('click', () => setActive(index + 1));
-
-        viewport.addEventListener('scroll', () => {
-          if (desktop.matches) return;
-          const width = viewport.clientWidth;
-          if (!width) return;
-          const newIndex = Math.round(viewport.scrollLeft / width);
-          if (newIndex !== index) setActive(newIndex, false);
-        }, { passive: true });
-
-        function handleLayout() {
-          sectionInView = desktop.matches ? true : sectionInView;
-          if (desktop.matches) {
-            viewport.scrollLeft = 0;
-            setActive(index, false);
-          } else {
-            track.style.transition = 'none';
-            track.style.transform = 'none';
-            viewport.scrollTo({ left: viewport.clientWidth * index, behavior: 'auto' });
-            startActiveShotAnimation(0);
-          }
-        }
-
-        const shots = document.querySelectorAll('.scrolling-shot');
-        shots.forEach((img) => {
-          if (img.complete) updateShotDistance();
-          else img.addEventListener('load', updateShotDistance, { once: true });
-        });
-
-        desktop.addEventListener('change', handleLayout);
-        window.addEventListener('resize', () => {
-          handleLayout();
-          updateShotDistance();
-        });
-
-        const observer = new IntersectionObserver((entries) => {
-          entries.forEach((entry) => {
-            if (entry.target !== section) return;
-            sectionInView = entry.isIntersecting;
-            if (sectionInView) startActiveShotAnimation(90);
-            else stopAllShotAnimations();
-          });
-        }, { threshold: 0.38, rootMargin: '0px 0px -8% 0px' });
-        observer.observe(section);
-
-        updateShotDistance();
-        setActive(0, false);
-      }
-
-    </script>
-
-  </body>
+ // Trame de points, calme au repos, qui s'écarte sous la souris
+ const c=$('pts'),x=c.getContext('2d'),hero=c.parentNode;let W,H,pts=[],sx=0,sy=0,mx=0,my=0,cible=0,force=0,tourne=0;
+ const trace=()=>{x.clearRect(0,0,W,H);mx+=(sx-mx)*.16;my+=(sy-my)*.16;force+=(cible-force)*.1;
+  for(const [i,j] of pts){const dx=i-mx,dy=j-my,d=Math.hypot(dx,dy)||1,f=Math.max(0,1-d/220)*force;
+   x.fillStyle=`rgba(255,255,255,${.1+f*.5})`;x.beginPath();x.arc(i+dx/d*f*14,j+dy/d*f*14,1.3+f*1.9,0,6.3);x.fill()}
+  tourne=Math.abs(sx-mx)+Math.abs(sy-my)+Math.abs(cible-force)*50>.5&&!fige?requestAnimationFrame(trace):0};
+ const reveille=()=>{if(!tourne)tourne=requestAnimationFrame(trace)};
+ const taille=new ResizeObserver(()=>{const d=Math.min(devicePixelRatio||1,2);W=hero.clientWidth;H=hero.clientHeight;c.width=W*d;c.height=H*d;x.setTransform(d,0,0,d,0,0);pts=[];
+  for(let j=14;j<H;j+=30)for(let i=14;i<W;i+=30)pts.push([i,j]);reveille()});taille.observe(hero);
+ hero.addEventListener('pointermove',e=>{if(e.pointerType==='touch')return;const b=hero.getBoundingClientRect();sx=e.clientX-b.left;sy=e.clientY-b.top;if(!cible&&force<.05){mx=sx;my=sy}cible=1;reveille()});
+ hero.addEventListener('pointerleave',()=>{cible=0;reveille()});
+}
+}
+</script>
+</body>
 </html>
