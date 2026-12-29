@@ -508,17 +508,21 @@ else{
   for(let k=1;k<=r.length;k++){$('rep').textContent=r.slice(0,k);if(k===cite)pin.classList.add('leve');if(k%3==0)bouche(1+Math.random()*4|0);await dors(30);if(fige)await libre()}
   $('rep').classList.remove('ecrit');bouche(1);await dors(1400);pin.classList.remove('leve');await dors(2400)}})();
 
- // Trame de points, calme au repos, qui s'écarte sous la souris
- const c=$('pts'),x=c.getContext('2d'),hero=c.parentNode;let W,H,pts=[],sx=0,sy=0,mx=0,my=0,cible=0,force=0,tourne=0;
+ // Trame de points, calme au repos, qui s'écarte sous la souris ou le doigt
+ const c=$('pts'),x=c.getContext('2d'),hero=c.parentNode;let W,H,pts=[],sx=0,sy=0,mx=0,my=0,cible=0,force=0,tourne=0,rayon=220,repos;
  const trace=()=>{x.clearRect(0,0,W,H);mx+=(sx-mx)*.16;my+=(sy-my)*.16;force+=(cible-force)*.1;
-  for(const [i,j] of pts){const dx=i-mx,dy=j-my,d=Math.hypot(dx,dy)||1,f=Math.max(0,1-d/220)*force;
+  for(const [i,j] of pts){const dx=i-mx,dy=j-my,d=Math.hypot(dx,dy)||1,f=Math.max(0,1-d/rayon)*force;
    x.fillStyle=`rgba(255,255,255,${.1+f*.5})`;x.beginPath();x.arc(i+dx/d*f*14,j+dy/d*f*14,1.3+f*1.9,0,6.3);x.fill()}
   tourne=Math.abs(sx-mx)+Math.abs(sy-my)+Math.abs(cible-force)*50>.5&&!fige?requestAnimationFrame(trace):0};
  const reveille=()=>{if(!tourne)tourne=requestAnimationFrame(trace)};
  const taille=new ResizeObserver(()=>{const d=Math.min(devicePixelRatio||1,2);W=hero.clientWidth;H=hero.clientHeight;c.width=W*d;c.height=H*d;x.setTransform(d,0,0,d,0,0);pts=[];
   for(let j=14;j<H;j+=30)for(let i=14;i<W;i+=30)pts.push([i,j]);reveille()});taille.observe(hero);
- hero.addEventListener('pointermove',e=>{if(e.pointerType==='touch')return;const b=hero.getBoundingClientRect();sx=e.clientX-b.left;sy=e.clientY-b.top;if(!cible&&force<.05){mx=sx;my=sy}cible=1;reveille()});
- hero.addEventListener('pointerleave',()=>{cible=0;reveille()});
+ const suit=(e,r)=>{const b=hero.getBoundingClientRect();clearTimeout(repos);rayon=r;sx=e.clientX-b.left;sy=e.clientY-b.top;if(!cible&&force<.05){mx=sx;my=sy}cible=1;reveille()};
+ hero.addEventListener('pointermove',e=>{if(e.pointerType!=='touch')suit(e,220)});
+ hero.addEventListener('pointerleave',e=>{if(e.pointerType!=='touch'){cible=0;reveille()}});
+ // Au doigt : les événements touch continuent pendant le défilement, contrairement aux pointer
+ for(const t of ['touchstart','touchmove'])hero.addEventListener(t,e=>suit(e.touches[0],170),{passive:true});
+ for(const t of ['touchend','touchcancel'])hero.addEventListener(t,()=>{clearTimeout(repos);repos=setTimeout(()=>{cible=0;reveille()},450)});
 }
 }
 </script>
