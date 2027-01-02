@@ -53,6 +53,7 @@ header .w{position:relative;display:flex;align-items:center;gap:1.8rem;min-heigh
 nav{display:flex;gap:1.7rem}
 nav a{text-decoration:none;font-weight:500;font-size:.95rem;letter-spacing:.004em;padding:.7rem 0;transition:opacity .2s}
 @media(hover:hover){nav a:hover{opacity:.7}}
+@media(min-width:941px){nav a{white-space:nowrap}}@media(min-width:941px) and (max-width:1120px){nav{gap:1.05rem}nav a{font-size:.88rem}}
 header .btn{min-height:44px;padding:.4rem 1.15rem;font-size:.95rem;white-space:nowrap}
 #menu,header .btn{position:relative}#menu::after,header .btn::after{content:"";position:absolute;inset:-7px -4px}
 #menu{display:none;width:44px;height:44px;border:0;border-radius:50%;background:#ffffff24;color:#fff;cursor:pointer;transition:transform .35s var(--res)}
@@ -278,7 +279,7 @@ footer .logo{color:#fff}footer a{text-decoration:none}
 <body>
 <header><div class="w">
  <a class="logo" href="#accueil"><img src="img/logo-blanc.png" alt="" width="238" height="206" style="width:auto;height:36px">Scale Funnel</a>
- <nav id="nav" aria-label="Navigation principale"><a href="#services">Services</a><a href="#ia">Visibilité IA</a><a href="#methode">Méthode VISA</a><a href="#resultats">Résultats</a><a href="#faq">Questions</a></nav>
+ <nav id="nav" aria-label="Navigation principale"><a href="#services">Services</a><a href="/prestations">Tarifs</a><a href="#ia">Visibilité IA</a><a href="#methode">Méthode VISA</a><a href="#resultats">Résultats</a><a href="#faq">Questions</a></nav>
  <a class="btn" href="https://calendly.com/scale-funnel/rdv-gratuit">Diagnostic gratuit</a>
  <button id="menu" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav"><svg width="22" height="16" viewBox="0 0 22 16" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M2 5h18"/><path d="M2 11h18"/></svg></button>
 </div></header>
@@ -411,7 +412,7 @@ footer .logo{color:#fff}footer a{text-decoration:none}
   <details><summary>Combien de temps avant de voir des résultats ?</summary><p>Cela dépend de votre métier, de votre ville, du nombre de concurrents et de ce que vous avez déjà en place. Un plombier dans une grande ville a plus de concurrence qu'un métier rare dans une petite commune. Et une entreprise qui a déjà des avis et un site avance plus vite qu'une entreprise qui part de zéro.</p><p>Les premiers effets se voient souvent sur la fiche Google. Le référencement du site et les réponses des IA se construisent ensuite, sur plusieurs mois. Après le diagnostic, nous vous donnons une estimation pour votre situation.</p></details>
   <details><summary>Je n'ai pas de site internet. Par où commencer ?</summary><p>Souvent par la fiche Google : elle peut vous rendre visible sur Maps même sans site. Le site vient ensuite rassurer, répondre aux questions et faciliter la demande de devis.</p></details>
   <details><summary>J'ai déjà un site. Faut-il le refaire ?</summary><p>Pas forcément. Et une refonte, ce n'est pas seulement un nouveau design : un beau site que personne ne trouve n'apporte pas de clients.</p><p>Nous regardons d'abord si le travail de référencement a été fait : une page claire pour chaque service, votre zone d'intervention, des textes qui répondent aux questions de vos clients, un site rapide sur téléphone et des informations que Google et les IA comprennent. S'il manque, nous le mettons en place.</p><p>Si votre site a une bonne base, nous le gardons et nous l'améliorons. S'il vous freine, nous le refaisons en travaillant ensemble le design, les textes et le référencement.</p></details>
-  <details><summary>Combien ça coûte ?</summary><p>Le prix dépend de ce qui existe déjà et de ce qu'il faut mettre en place. Vous recevez un devis clair après le diagnostic gratuit.</p></details>
+  <details><summary>Combien ça coûte ?</summary><p>Nos prix sont affichés, TTC. Fiche Google : 190 € en une seule fois, ou 150 € par mois sur 12 mois. Site WordPress jusqu'à 10 pages, fiche Google comprise : 890 €. Refonte d'un site vitrine one page : à partir de 490 €. Tout est détaillé sur la page <a href="/prestations">Prestations et tarifs</a>.</p></details>
   <details><summary>Travaillez-vous avec mon métier et dans ma région ?</summary><p>Oui, si vos clients sont dans une zone précise : artisans, commerces, professions de santé, services à domicile, petites entreprises. Nous accompagnons des professionnels dans toute la France, à distance.</p></details>
  </div>
 </div></section>
@@ -429,7 +430,7 @@ footer .logo{color:#fff}footer a{text-decoration:none}
 
 <footer><div class="w">
  <div><a class="logo" href="#accueil"><img src="img/logo-blanc.png" alt="" width="238" height="206" style="width:auto;height:36px">Scale Funnel</a><span>Visibilité locale sur Google<br>et dans les IA.</span></div>
- <div><a href="#services">Services</a><a href="#ia">Visibilité IA</a><a href="#methode">Méthode VISA</a><a href="#resultats">Résultats</a></div>
+ <div><a href="#services">Services</a><a href="/prestations">Prestations et tarifs</a><a href="#ia">Visibilité IA</a><a href="#methode">Méthode VISA</a><a href="#resultats">Résultats</a></div>
  <div><a href="https://www.instagram.com/scalefunnel1">Instagram</a><a href="https://calendly.com/scale-funnel/rdv-gratuit">Prendre rendez-vous</a><a href="https://wa.me/33756979533">WhatsApp</a><a href="mailto:contact@scale-funnel.com">contact@scale-funnel.com</a></div>
  <div><a href="mentions-legales.html">Mentions légales</a><a href="mentions-legales.html#confidentialite">Confidentialité</a><a href="mentions-legales.html#cookies">Cookies</a><span>© 2026 Scale Funnel</span><button id="pause" type="button">Arrêter les animations</button></div>
 </div></footer>
